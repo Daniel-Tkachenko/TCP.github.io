@@ -1,0 +1,2839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="From custom-designed nutcrackers to designer collectible pieces, The Christmas Palace is where decorators have shopped since 1992.">
+    <title>Wow! magical. — The Christmas Palace</title>
+
+    <style>
+        :root {
+            --DT-color-text: #ffffff;
+            --DT-color-btn-bg: #A81E22;
+            --DT-color-btn-bg-hover: #690e14;
+            --DT-color-btn-text: #ffffff;
+            --DT-font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+            --DT-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--DT-font-sans);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .DT_container {
+            width: 100%;
+            max-width: 1340px;
+            margin: 0 auto;
+            padding: 0 22px;
+        }
+
+        /* Hero */
+        .DT_image-hero {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background-image: url('./img/hero.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: var(--DT-color-text);
+            padding: 80px 0;
+        }
+
+        .DT_image-hero__container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .DT_image-hero__content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 480px;
+        }
+
+        .DT_image-hero__title {
+            font-family: var(--DT-font-serif);
+            font-size: 64px;
+            font-weight: 600;
+            line-height: 1.05;
+            letter-spacing: -0.01em;
+            margin: 0;
+            color: var(--DT-color-text);
+        }
+
+        .DT_image-hero__text {
+            font-size: 18px;
+            line-height: 1.55;
+            margin: 0;
+            font-weight: 400;
+            color: var(--DT-color-text);
+        }
+
+        .DT_image-hero__btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            align-self: flex-start;
+            padding: 14px 32px;
+            margin-top: 8px;
+            background-color: var(--DT-color-btn-bg);
+            color: var(--DT-color-btn-text);
+            border: 1px solid transparent;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: background-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .DT_image-hero__btn:hover,
+        .DT_image-hero__btn:focus-visible {
+            background-color: var(--DT-color-btn-bg-hover);
+            transform: translateY(-2px);
+        }
+
+        .DT_image-hero__btn:focus-visible {
+            outline: 3px solid rgba(255, 255, 255, 0.6);
+            outline-offset: 3px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .DT_image-hero {
+                min-height: 460px;
+                padding: 60px 0;
+            }
+            .DT_image-hero__container {
+                justify-content: flex-start;
+            }
+            .DT_image-hero__content {
+                max-width: 100%;
+            }
+            .DT_image-hero__title {
+                font-size: 36px;
+            }
+            .DT_image-hero__text {
+                font-size: 15px;
+            }
+            .DT_image-hero__btn {
+                width: 100%;
+                max-width: 320px;
+                font-size: 14px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .DT_image-hero__btn { transition: none; }
+            .DT_image-hero__btn:hover,
+            .DT_image-hero__btn:focus-visible { transform: none; }
+        }
+    </style>
+</head>
+<body>
+    <section class="DT_image-hero" aria-labelledby="DT_image-hero-title">
+        <div class="DT_image-hero__container">
+            <div class="DT_image-hero__content">
+                <h2 class="DT_image-hero__title" id="DT_image-hero-title">
+                    Wow! magical.
+                </h2>
+                <p class="DT_image-hero__text">
+                    From custom-designed nutcrackers to designer collectible pieces no one else carries, The Christmas Palace is where decorators have shopped for since 1992.
+                </p>
+                <a href="/collections/all" class="DT_image-hero__btn" aria-label="Shop the collection">
+                    Shop Collection
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <style>
+    .DT_trust-bar {
+        padding: 40px 0;
+        background-color: #ffffff;
+        border-top: 1px solid rgba(0, 0, 0, 0.06);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_trust-bar *,
+    .DT_trust-bar *::before,
+    .DT_trust-bar *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_trust-bar__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_trust-bar__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 32px;
+    }
+
+    .DT_trust-bar__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 4px;
+    }
+
+    .DT_trust-bar__icon {
+        height: 64px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .DT_trust-bar__icon img {
+        display: block;
+        max-height: 64px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .DT_trust-bar__stars {
+        display: inline-flex;
+        gap: 2px;
+        color: #1a1a1a;
+        font-size: 18px;
+        line-height: 1;
+    }
+
+    .DT_trust-bar__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 1.2;
+        margin: 0;
+        color: #1a1a1a;
+    }
+
+    .DT_trust-bar__title--with-rating {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-weight: 500;
+    }
+
+    .DT_trust-bar__subtitle {
+        font-size: 14px;
+        line-height: 1.4;
+        margin: 0;
+        color: #555;
+    }
+
+    @media (max-width: 768px) {
+        .DT_trust-bar { padding: 28px 0; }
+        .DT_trust-bar__list { grid-template-columns: repeat(2, 1fr); gap: 24px 16px; }
+        .DT_trust-bar__icon { height: 52px; }
+        .DT_trust-bar__icon img { max-height: 52px; }
+        .DT_trust-bar__title { font-size: 16px; }
+        .DT_trust-bar__subtitle { font-size: 13px; }
+    }
+
+    @media (max-width: 380px) {
+        .DT_trust-bar__list { grid-template-columns: 1fr; }
+    }
+</style>
+
+    <section class="DT_trust-bar" aria-label="Why shop with us">
+        <div class="DT_trust-bar__container">
+            <ul class="DT_trust-bar__list">
+
+                <li class="DT_trust-bar__item">
+                    <div class="DT_trust-bar__icon">
+                        <img src="./img/dtrust-1.png" alt="" aria-hidden="true">
+                    </div>
+                    <h3 class="DT_trust-bar__title">Est. 1992</h3>
+                    <p class="DT_trust-bar__subtitle">35 Years</p>
+                </li>
+
+                <li class="DT_trust-bar__item">
+                    <div class="DT_trust-bar__icon">
+                        <img src="./img/dtrust-2.png" alt="" aria-hidden="true">
+                    </div>
+                    <p class="DT_trust-bar__title DT_trust-bar__title--with-rating">
+                        <span class="DT_trust-bar__stars" aria-hidden="true">★★★★★</span>
+                        <span>4.8/5</span>
+                    </p>
+                    <p class="DT_trust-bar__subtitle">5,200+ Reviews</p>
+                </li>
+
+                <li class="DT_trust-bar__item">
+                    <div class="DT_trust-bar__icon">
+                        <img src="./img/dtrust-3.png" alt="" aria-hidden="true">
+                    </div>
+                    <h3 class="DT_trust-bar__title">Same-Day Shipping</h3>
+                    <p class="DT_trust-bar__subtitle">Orders placed by 2 PM</p>
+                </li>
+
+                <li class="DT_trust-bar__item">
+                    <div class="DT_trust-bar__icon">
+                        <img src="./img/dtrust-4.png" alt="" aria-hidden="true">
+                    </div>
+                    <h3 class="DT_trust-bar__title">Free Shipping</h3>
+                    <p class="DT_trust-bar__subtitle">On orders $99+</p>
+                </li>
+
+            </ul>
+        </div>
+    </section>
+
+    <style>
+    .DT_products {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_products *,
+    .DT_products *::before,
+    .DT_products *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_products__container {
+        width: 100%;
+        max-width: 1344px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_products__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0 0 40px;
+    }
+
+    .DT_products__grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 32px;
+    }
+
+    .DT_products__card {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .DT_products__link {
+        text-decoration: none;
+        color: inherit;
+        display: contents;
+    }
+
+    .DT_products__media {
+        position: relative;
+        margin: 0;
+        aspect-ratio: 312 / 416;
+        overflow: hidden;
+        background-color: #f5f5f5;
+    }
+
+    .DT_products__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+
+    .DT_products__link:hover .DT_products__image,
+    .DT_products__link:focus-visible .DT_products__image {
+        transform: scale(1.04);
+    }
+
+    .DT_products__badge {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        padding: 4px 10px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        line-height: 1.5;
+        color: #ffffff;
+        background-color: #1a1a1a;
+    }
+
+    .DT_products__badge--bestseller {
+        background-color: #1f4030;
+    }
+
+    .DT_products__badge--sale {
+        background-color: #ffffff;
+        color: #1a1a1a;
+    }
+
+    .DT_products__badge--new {
+        background-color: #d97a3a;
+    }
+
+    .DT_products__name {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.3;
+        margin: 4px 0 0;
+        color: #1a1a1a;
+    }
+
+    .DT_products__rating {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        color: #555;
+    }
+
+    .DT_products__stars {
+        display: inline-flex;
+        gap: 1px;
+        font-size: 14px;
+        line-height: 1;
+        color: #1a1a1a;
+        letter-spacing: 1px;
+    }
+
+    .DT_products__star--empty {
+        color: #c8c8c8;
+    }
+
+    .DT_products__rating-count {
+        color: #888;
+    }
+
+    .DT_products__price {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 8px;
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+    .DT_products__price-sale {
+        color: #A81E22;
+        font-weight: 600;
+    }
+
+    .DT_products__price-original {
+        color: #999;
+        text-decoration: line-through;
+        font-weight: 400;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_products__grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px 18px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .DT_products {
+            padding: 40px 0;
+        }
+        .DT_products__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+            margin-bottom: 28px;
+        }
+        .DT_products__name {
+            font-size: 16px;
+        }
+        .DT_products__price {
+            font-size: 16px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_products__image { transition: none; }
+        .DT_products__link:hover .DT_products__image,
+        .DT_products__link:focus-visible .DT_products__image { transform: none; }
+    }
+</style>
+
+    <section class="DT_products" aria-labelledby="DT_products-title">
+    <div class="DT_products__container">
+        <h2 class="DT_products__title" id="DT_products-title">Most loved this season</h2>
+
+        <ul class="DT_products__grid">
+
+            <li class="DT_products__card">
+                <a class="DT_products__link" href="/products/winter-evergreen-gift-set">
+                    <figure class="DT_products__media">
+                        <img class="DT_products__image" src="./img/pim-1.png" alt="Winter Evergreen Gift Set" loading="lazy">
+                        <span class="DT_products__badge DT_products__badge--bestseller">Best seller</span>
+                    </figure>
+                    <h3 class="DT_products__name">Winter Evergreen Gift Set</h3>
+                    <div class="DT_products__rating" aria-label="Rated 4 out of 5 by 127 customers">
+                        <span class="DT_products__stars" aria-hidden="true">
+                            ★★★★<span class="DT_products__star--empty">★</span>
+                        </span>
+                        <span class="DT_products__rating-count">(127)</span>
+                    </div>
+                    <div class="DT_products__price">
+                        <span class="DT_products__price-sale">$35</span>
+                        <span class="DT_products__price-original">$42</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_products__card">
+                <a class="DT_products__link" href="/products/72-led-flashing-polestars">
+                    <figure class="DT_products__media">
+                        <img class="DT_products__image" src="./img/pim-2.png" alt="72 LED Flashing Polestars" loading="lazy">
+                        <span class="DT_products__badge DT_products__badge--sale">Sale</span>
+                    </figure>
+                    <h3 class="DT_products__name">72 LED Flashing Polestars</h3>
+                    <div class="DT_products__rating" aria-label="Rated 4 out of 5 by 127 customers">
+                        <span class="DT_products__stars" aria-hidden="true">
+                            ★★★★<span class="DT_products__star--empty">★</span>
+                        </span>
+                        <span class="DT_products__rating-count">(127)</span>
+                    </div>
+                    <div class="DT_products__price">
+                        <span class="DT_products__price-sale">$35</span>
+                        <span class="DT_products__price-original">$42</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_products__card">
+                <a class="DT_products__link" href="/products/glitter-curly-spray-set">
+                    <figure class="DT_products__media">
+                        <img class="DT_products__image" src="./img/pim-3.png" alt='26" Glitter Curly Spray Set of 6' loading="lazy">
+                        <span class="DT_products__badge DT_products__badge--bestseller">Best seller</span>
+                    </figure>
+                    <h3 class="DT_products__name">26&quot; Glitter Curly Spray Set of 6</h3>
+                    <div class="DT_products__rating" aria-label="Rated 4 out of 5 by 127 customers">
+                        <span class="DT_products__stars" aria-hidden="true">
+                            ★★★★<span class="DT_products__star--empty">★</span>
+                        </span>
+                        <span class="DT_products__rating-count">(127)</span>
+                    </div>
+                    <div class="DT_products__price">
+                        <span class="DT_products__price-sale">$35</span>
+                        <span class="DT_products__price-original">$42</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_products__card">
+                <a class="DT_products__link" href="/products/shiny-shatterproof-ball-set">
+                    <figure class="DT_products__media">
+                        <img class="DT_products__image" src="./img/pim-4.png" alt='5.5" Shiny Shatterproof Ball Set of 6' loading="lazy">
+                        <span class="DT_products__badge DT_products__badge--new">New</span>
+                    </figure>
+                    <h3 class="DT_products__name">5.5&quot; Shiny Shatterproof Ball Set of 6</h3>
+                    <div class="DT_products__rating" aria-label="Rated 4 out of 5 by 127 customers">
+                        <span class="DT_products__stars" aria-hidden="true">
+                            ★★★★<span class="DT_products__star--empty">★</span>
+                        </span>
+                        <span class="DT_products__rating-count">(127)</span>
+                    </div>
+                    <div class="DT_products__price">
+                        <span class="DT_products__price-sale">$35</span>
+                        <span class="DT_products__price-original">$42</span>
+                    </div>
+                </a>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+<style>
+    .DT_collection {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_collection *,
+    .DT_collection *::before,
+    .DT_collection *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_collection__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_collection__header {
+        text-align: center;
+        margin: 0 0 36px;
+    }
+
+    .DT_collection__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: #1a1a1a;
+        margin: 0 0 8px;
+    }
+
+    .DT_collection__subtitle {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 1.4;
+        color: #4a4a4a;
+        margin: 0;
+    }
+
+    .DT_collection__grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .DT_collection__card {
+        position: relative;
+        margin: 0;
+    }
+
+    .DT_collection__link {
+        position: relative;
+        display: block;
+        text-decoration: none;
+        color: #ffffff;
+        overflow: hidden;
+        aspect-ratio: 426 / 533;
+    }
+
+    .DT_collection__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .DT_collection__link:hover .DT_collection__image,
+    .DT_collection__link:focus-visible .DT_collection__image {
+        transform: scale(1.04);
+    }
+
+    /* Subtle gradient at the bottom so light text reads on bright photos */
+    .DT_collection__link::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            to bottom,
+            transparent 50%,
+            rgba(0, 0, 0, 0.45) 100%
+        );
+        pointer-events: none;
+    }
+
+    .DT_collection__overlay {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 28px;
+        padding: 0 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        text-align: center;
+        z-index: 1;
+    }
+
+    .DT_collection__card-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        margin: 0;
+        color: #ffffff;
+    }
+
+    .DT_collection__cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 14px;
+        font-weight: 400;
+        color: #ffffff;
+        letter-spacing: 0.04em;
+    }
+
+    .DT_collection__cta::after {
+        content: '›';
+        font-size: 16px;
+        line-height: 1;
+        margin-left: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_collection__grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+        .DT_collection__grid > .DT_collection__card:last-child {
+            grid-column: span 2;
+            max-width: 50%;
+            margin: 0 auto;
+            justify-self: center;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_collection {
+            padding: 40px 0;
+        }
+        .DT_collection__title {
+            font-size: 20px;
+            letter-spacing: 0.16em;
+        }
+        .DT_collection__subtitle {
+            font-size: 17px;
+        }
+        .DT_collection__grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+        .DT_collection__grid > .DT_collection__card:last-child {
+            grid-column: auto;
+            max-width: 100%;
+        }
+        .DT_collection__overlay {
+            bottom: 22px;
+        }
+        .DT_collection__card-title {
+            font-size: 18px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_collection__image { transition: none; }
+        .DT_collection__link:hover .DT_collection__image,
+        .DT_collection__link:focus-visible .DT_collection__image { transform: none; }
+    }
+</style>
+
+<section class="DT_collection" aria-labelledby="DT_collection-title">
+    <div class="DT_collection__container">
+        <div class="DT_collection__header">
+            <h2 class="DT_collection__title" id="DT_collection-title">Featured collection</h2>
+            <p class="DT_collection__subtitle">Find what your space needs</p>
+        </div>
+
+        <ul class="DT_collection__grid">
+
+            <li class="DT_collection__card">
+                <a class="DT_collection__link" href="/collections/realistic-trees" aria-label="Shop realistic trees">
+                    <img class="DT_collection__image" src="./img/collectionim-1.png" alt="" loading="lazy">
+                    <div class="DT_collection__overlay">
+                        <h3 class="DT_collection__card-title">Realistic Trees</h3>
+                        <span class="DT_collection__cta">Shop Now</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_collection__card">
+                <a class="DT_collection__link" href="/collections/lights" aria-label="Shop lights">
+                    <img class="DT_collection__image" src="./img/collectionim-2.png" alt="" loading="lazy">
+                    <div class="DT_collection__overlay">
+                        <h3 class="DT_collection__card-title">Lights</h3>
+                        <span class="DT_collection__cta">Shop Now</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_collection__card">
+                <a class="DT_collection__link" href="/collections/decor" aria-label="Shop decor">
+                    <img class="DT_collection__image" src="./img/collectionim-3.png" alt="" loading="lazy">
+                    <div class="DT_collection__overlay">
+                        <h3 class="DT_collection__card-title">Decor</h3>
+                        <span class="DT_collection__cta">Shop Now</span>
+                    </div>
+                </a>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+<style>
+    .DT_features-grid {
+        padding: 64px 0;
+        background-color: #f8ece0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_features-grid *,
+    .DT_features-grid *::before,
+    .DT_features-grid *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_features-grid__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_features-grid__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0 0 56px;
+    }
+
+    .DT_features-grid__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 56px 40px;
+    }
+
+    .DT_features-grid__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+        padding: 0 16px;
+    }
+
+    .DT_features-grid__icon {
+        height: 90px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        margin-bottom: 4px;
+    }
+
+    .DT_features-grid__icon img {
+        display: block;
+        max-height: 90px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .DT_features-grid__card-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.25;
+        margin: 0;
+        color: #1a1a1a;
+    }
+
+    .DT_features-grid__text {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #555;
+        margin: 0;
+        max-width: 340px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_features-grid__list {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 48px 24px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_features-grid {
+            padding: 48px 0;
+        }
+        .DT_features-grid__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+            margin-bottom: 40px;
+        }
+        .DT_features-grid__list {
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+        .DT_features-grid__icon {
+            height: 76px;
+        }
+        .DT_features-grid__icon img {
+            max-height: 76px;
+        }
+        .DT_features-grid__card-title {
+            font-size: 18px;
+        }
+        .DT_features-grid__text {
+            font-size: 13px;
+        }
+    }
+</style>
+
+<section class="DT_features-grid" aria-labelledby="DT_features-grid-title">
+    <div class="DT_features-grid__container">
+        <h2 class="DT_features-grid__title" id="DT_features-grid-title">
+            Why decorators choose The Christmas Palace
+        </h2>
+
+        <ul class="DT_features-grid__list">
+
+            <li class="DT_features-grid__item">
+                <div class="DT_features-grid__icon">
+                    <img src="./img/dic1.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_features-grid__card-title">Open Year-Round</h3>
+                <p class="DT_features-grid__text">
+                    The full range is available in January just as much as November — plan, restock, and replace without the December scramble.
+                </p>
+            </li>
+
+            <li class="DT_features-grid__item">
+                <div class="DT_features-grid__icon">
+                    <img src="./img/dic2.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_features-grid__card-title">Same-Day Shipping</h3>
+                <p class="DT_features-grid__text">
+                    Orders placed by 2 PM ship the same day — excluding oversized items and 18ft trees. Most customers receive their order within 2 days.
+                </p>
+            </li>
+
+            <li class="DT_features-grid__item">
+                <div class="DT_features-grid__icon">
+                    <img src="./img/dic3.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_features-grid__card-title">Designs You Won't Find Anywhere Else</h3>
+                <p class="DT_features-grid__text">
+                    Custom-painted nutcrackers, exclusive ribbons, and designer pieces we commission ourselves — so your home looks like no one else's.
+                </p>
+            </li>
+
+            <li class="DT_features-grid__item">
+                <div class="DT_features-grid__icon">
+                    <img src="./img/dic4.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_features-grid__card-title">Every Scale, Every Budget</h3>
+                <p class="DT_features-grid__text">
+                    Single ornament or full commercial installation — collectors, designers, hotels, and families all shop the same catalogue.
+                </p>
+            </li>
+
+            <li class="DT_features-grid__item">
+                <div class="DT_features-grid__icon">
+                    <img src="./img/dic5.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_features-grid__card-title">Curbside Pick Up</h3>
+                <p class="DT_features-grid__text">
+                    Shop online, collect same day. One showroom in Miami — see it in person before you take it home.
+                </p>
+            </li>
+
+            <li class="DT_features-grid__item">
+                <div class="DT_features-grid__icon">
+                    <img src="./img/dic1.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_features-grid__card-title">Expert Guidance, In-Store or Online</h3>
+                <p class="DT_features-grid__text">
+                    Chat with a specialist who knows every product. The same expertise you'd get walking into our stores — available online Mon–Sat.
+                </p>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+<style>
+    .DT_gallery {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_gallery *,
+    .DT_gallery *::before,
+    .DT_gallery *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_gallery__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_gallery__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0 0 36px;
+    }
+
+    .DT_gallery__grid {
+        list-style: none;
+        margin: 0 0 36px;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+    }
+
+    .DT_gallery__item {
+        margin: 0;
+    }
+
+    .DT_gallery__card {
+        position: relative;
+        display: block;
+        width: 100%;
+        aspect-ratio: 312 / 416;
+        overflow: hidden;
+        background-color: #1a1a1a;
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+    }
+
+    .DT_gallery__card:hover,
+    .DT_gallery__card:focus-visible {
+        transform: translateY(-3px);
+    }
+
+    .DT_gallery__card:focus-visible {
+        outline: 3px solid #A81E22;
+        outline-offset: 3px;
+    }
+
+    .DT_gallery__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .DT_gallery__play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 48px;
+        height: 48px;
+        border-radius: 999px;
+        background-color: rgba(255, 255, 255, 0.95);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .DT_gallery__card:hover .DT_gallery__play,
+    .DT_gallery__card:focus-visible .DT_gallery__play {
+        transform: translate(-50%, -50%) scale(1.08);
+        background-color: #ffffff;
+    }
+
+    .DT_gallery__play svg {
+        width: 18px;
+        height: 18px;
+        fill: #1a1a1a;
+        margin-left: 3px; /* optical centering of the triangle */
+    }
+
+    /* CTA Button */
+    .DT_gallery__cta-wrap {
+        display: flex;
+        justify-content: center;
+    }
+
+    .DT_gallery__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 36px;
+        background-color: #A81E22;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .DT_gallery__btn:hover,
+    .DT_gallery__btn:focus-visible {
+        background-color: #690e14;
+        transform: translateY(-2px);
+    }
+
+    .DT_gallery__btn:focus-visible {
+        outline: 3px solid rgba(0, 0, 0, 0.4);
+        outline-offset: 3px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_gallery__grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .DT_gallery {
+            padding: 40px 0;
+        }
+        .DT_gallery__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+            margin-bottom: 28px;
+        }
+        .DT_gallery__btn {
+            width: 100%;
+            max-width: 320px;
+        }
+        .DT_gallery__play {
+            width: 42px;
+            height: 42px;
+        }
+        .DT_gallery__play svg {
+            width: 16px;
+            height: 16px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_gallery__card,
+        .DT_gallery__play,
+        .DT_gallery__btn { transition: none; }
+        .DT_gallery__card:hover,
+        .DT_gallery__card:focus-visible,
+        .DT_gallery__btn:hover,
+        .DT_gallery__btn:focus-visible { transform: none; }
+        .DT_gallery__card:hover .DT_gallery__play,
+        .DT_gallery__card:focus-visible .DT_gallery__play {
+            transform: translate(-50%, -50%);
+        }
+    }
+</style>
+
+<section class="DT_gallery" aria-labelledby="DT_gallery-title">
+    <div class="DT_gallery__container">
+        <h2 class="DT_gallery__title" id="DT_gallery-title">Real Homes. Real Results.</h2>
+
+        <ul class="DT_gallery__grid">
+
+            <li class="DT_gallery__item">
+                <a class="DT_gallery__card" href="/gallery/video-1" aria-label="Watch home tour 1">
+                    <img class="DT_gallery__image" src="gallery-1.jpg" alt="" loading="lazy">
+                    <span class="DT_gallery__play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M7 4.5v15l13-7.5L7 4.5z"/>
+                        </svg>
+                    </span>
+                </a>
+            </li>
+
+            <li class="DT_gallery__item">
+                <a class="DT_gallery__card" href="/gallery/video-2" aria-label="Watch home tour 2">
+                    <img class="DT_gallery__image" src="gallery-2.jpg" alt="" loading="lazy">
+                    <span class="DT_gallery__play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M7 4.5v15l13-7.5L7 4.5z"/>
+                        </svg>
+                    </span>
+                </a>
+            </li>
+
+            <li class="DT_gallery__item">
+                <a class="DT_gallery__card" href="/gallery/video-3" aria-label="Watch home tour 3">
+                    <img class="DT_gallery__image" src="gallery-3.jpg" alt="" loading="lazy">
+                    <span class="DT_gallery__play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M7 4.5v15l13-7.5L7 4.5z"/>
+                        </svg>
+                    </span>
+                </a>
+            </li>
+
+            <li class="DT_gallery__item">
+                <a class="DT_gallery__card" href="/gallery/video-4" aria-label="Watch home tour 4">
+                    <img class="DT_gallery__image" src="gallery-4.jpg" alt="" loading="lazy">
+                    <span class="DT_gallery__play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M7 4.5v15l13-7.5L7 4.5z"/>
+                        </svg>
+                    </span>
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="DT_gallery__cta-wrap">
+            <a href="/gallery" class="DT_gallery__btn">View Gallery</a>
+        </div>
+    </div>
+</section>
+
+<style>
+    .DT_curated {
+        background-color: #FEF5EC;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_curated *,
+    .DT_curated *::before,
+    .DT_curated *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_curated__inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: stretch;
+        min-height: 480px;
+    }
+
+    /* Media column */
+    .DT_curated__media {
+        position: relative;
+        overflow: hidden;
+        background-color: #1a1a1a;
+    }
+
+    .DT_curated__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Content column */
+    .DT_curated__content {
+        padding: 56px 56px 56px 48px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .DT_curated__header {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .DT_curated__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_curated__subtitle {
+        font-size: 16px;
+        line-height: 1.55;
+        color: #1a1a1a;
+        margin: 0;
+        max-width: 460px;
+        align-self: center;
+    }
+
+    /* Cards grid */
+    .DT_curated__grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .DT_curated__card {
+        margin: 0;
+    }
+
+    .DT_curated__link {
+        display: block;
+        padding: 18px 20px;
+        /* background-color: #ffffff; */
+        border: 1px solid #e3d8c9;
+        text-decoration: none;
+        color: inherit;
+        transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .DT_curated__link:hover,
+    .DT_curated__link:focus-visible {
+        border-color: #1a1a1a;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .DT_curated__link:focus-visible {
+        outline: 3px solid rgba(200, 32, 44, 0.4);
+        outline-offset: 2px;
+    }
+
+    .DT_curated__card-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.25;
+        color: #1a1a1a;
+        margin: 0 0 6px;
+    }
+
+    .DT_curated__card-meta {
+        font-size: 14px;
+        line-height: 1.4;
+        color: #555;
+        margin: 0;
+    }
+
+    .DT_curated__price {
+        color: #A81E22;
+        font-weight: 600;
+    }
+
+    .DT_curated__separator {
+        margin: 0 6px;
+        color: #aaa;
+    }
+
+    .DT_curated__save {
+        color: #A81E22;
+        font-weight: 600;
+    }
+
+    /* CTA */
+    .DT_curated__cta-wrap {
+        display: flex;
+        justify-content: center;
+        margin-top: 8px;
+    }
+
+    .DT_curated__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 32px;
+        background-color: #A81E22;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .DT_curated__btn:hover,
+    .DT_curated__btn:focus-visible {
+        background-color: #690e14;
+        transform: translateY(-2px);
+    }
+
+    .DT_curated__btn:focus-visible {
+        outline: 3px solid rgba(0, 0, 0, 0.4);
+        outline-offset: 3px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .DT_curated__content {
+            padding: 48px 32px;
+        }
+    }
+
+    @media (max-width: 800px) {
+        .DT_curated__inner {
+            grid-template-columns: 1fr;
+            min-height: 0;
+        }
+
+        .DT_curated__media {
+            aspect-ratio: 16 / 10;
+        }
+
+        .DT_curated__content {
+            padding: 40px 24px;
+        }
+
+        .DT_curated__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+        }
+
+        .DT_curated__subtitle {
+            font-size: 15px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .DT_curated__grid {
+            grid-template-columns: 1fr;
+        }
+
+        .DT_curated__card-title {
+            font-size: 18px;
+        }
+
+        .DT_curated__btn {
+            width: 100%;
+            max-width: 320px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_curated__link,
+        .DT_curated__btn { transition: none; }
+        .DT_curated__link:hover,
+        .DT_curated__link:focus-visible,
+        .DT_curated__btn:hover,
+        .DT_curated__btn:focus-visible { transform: none; }
+    }
+</style>
+
+<section class="DT_curated" aria-labelledby="DT_curated-title">
+    <div class="DT_curated__inner">
+
+        <div class="DT_curated__media">
+            <img class="DT_curated__image" src="./img/designer1.png" alt="Holiday-decorated living room with red and gold Christmas tree and fireplace" loading="lazy">
+        </div>
+
+        <div class="DT_curated__content">
+            <div class="DT_curated__header">
+                <h2 class="DT_curated__title" id="DT_curated-title">Designer-curated looks.</h2>
+                <p class="DT_curated__subtitle">
+                    Every ornament, ribbon, and accent chosen to work together to bring the magic to your home.
+                </p>
+            </div>
+
+            <ul class="DT_curated__grid">
+
+                <li class="DT_curated__card">
+                    <a class="DT_curated__link" href="/collections/crimson-gold-splendor">
+                        <h3 class="DT_curated__card-title">Crimson Gold Splendor</h3>
+                        <p class="DT_curated__card-meta">
+                            From <span class="DT_curated__price">$2,795</span>
+                            <span class="DT_curated__separator">•</span>
+                            <span class="DT_curated__save">Save $445</span>
+                        </p>
+                    </a>
+                </li>
+
+                <li class="DT_curated__card">
+                    <a class="DT_curated__link" href="/collections/holly-traditions">
+                        <h3 class="DT_curated__card-title">Holly Traditions</h3>
+                        <p class="DT_curated__card-meta">
+                            From <span class="DT_curated__price">$3,495</span>
+                        </p>
+                    </a>
+                </li>
+
+                <li class="DT_curated__card">
+                    <a class="DT_curated__link" href="/collections/pearl-enchantment">
+                        <h3 class="DT_curated__card-title">Pearl Enchantment</h3>
+                        <p class="DT_curated__card-meta">
+                            From <span class="DT_curated__price">$3,795</span>
+                        </p>
+                    </a>
+                </li>
+
+                <li class="DT_curated__card">
+                    <a class="DT_curated__link" href="/collections/jim-marvin-bubblegum">
+                        <h3 class="DT_curated__card-title">Jim Marvin Bubblegum</h3>
+                        <p class="DT_curated__card-meta">
+                            From <span class="DT_curated__price">$8,495</span>
+                        </p>
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="DT_curated__cta-wrap">
+                <a href="/collections/complete-packages" class="DT_curated__btn">
+                    Shop All Complete Packages
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<style>
+    .DT_quiz {
+        padding: 80px 0 60px;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_quiz *,
+    .DT_quiz *::before,
+    .DT_quiz *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_quiz__container {
+        width: 100%;
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+
+    .DT_quiz__header {
+        text-align: center;
+        margin: 0 0 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .DT_quiz__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_quiz__subtitle {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 1.45;
+        color: #4a4a4a;
+        margin: 0;
+        max-width: 780px;
+        align-self: center;
+    }
+
+    /* Asymmetric grid: 1 wide card + 2 narrow cards (2/1/1 column ratio) */
+    .DT_quiz__grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 16px;
+    }
+
+    .DT_quiz__card {
+        margin: 0;
+    }
+
+    .DT_quiz__link {
+        position: relative;
+        display: block;
+        text-decoration: none;
+        color: #ffffff;
+        overflow: hidden;
+        height: 500px;
+    }
+
+    .DT_quiz__card--wide .DT_quiz__link {
+        height: 500px;
+    }
+
+    .DT_quiz__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .DT_quiz__link:hover .DT_quiz__image,
+    .DT_quiz__link:focus-visible .DT_quiz__image {
+        transform: scale(1.04);
+    }
+
+    /* Bottom gradient so white text reads on bright photos */
+    .DT_quiz__link::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            to bottom,
+            transparent 45%,
+            rgba(0, 0, 0, 0.55) 100%
+        );
+        pointer-events: none;
+    }
+
+    .DT_quiz__overlay {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 32px;
+        padding: 0 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+        z-index: 1;
+    }
+
+    .DT_quiz__card-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        margin: 0;
+        color: #ffffff;
+    }
+
+    .DT_quiz__card-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 14px;
+        font-weight: 400;
+        letter-spacing: 0.04em;
+        color: #ffffff;
+    }
+
+    .DT_quiz__card-cta::after {
+        content: '›';
+        font-size: 16px;
+        line-height: 1;
+        margin-left: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_quiz__grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+        .DT_quiz__card--wide {
+            grid-column: span 2;
+        }
+        .DT_quiz__card--wide .DT_quiz__link {
+            height: 380px;
+        }
+        .DT_quiz__link {
+            height: 500px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_quiz {
+            padding: 36px 0 44px;
+        }
+        .DT_quiz__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+        }
+        .DT_quiz__subtitle {
+            font-size: 17px;
+        }
+        .DT_quiz__grid {
+            grid-template-columns: 1fr;
+        }
+        .DT_quiz__card--wide {
+            grid-column: auto;
+        }
+        .DT_quiz__card--wide .DT_quiz__link,
+        .DT_quiz__link {
+            height: 420px;
+        }
+        .DT_quiz__card-title {
+            font-size: 20px;
+        }
+        .DT_quiz__overlay {
+            bottom: 24px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_quiz__image { transition: none; }
+        .DT_quiz__link:hover .DT_quiz__image,
+        .DT_quiz__link:focus-visible .DT_quiz__image { transform: none; }
+    }
+</style>
+
+<section class="DT_quiz" aria-labelledby="DT_quiz-title">
+    <div class="DT_quiz__container">
+        <div class="DT_quiz__header">
+            <h2 class="DT_quiz__title" id="DT_quiz-title">Not sure where to start?</h2>
+            <p class="DT_quiz__subtitle">
+                Our specialists usually ask the questions in store. Now you can answer them in 2 minutes from home and we'll build your personalized shopping list.
+            </p>
+        </div>
+
+        <ul class="DT_quiz__grid">
+
+            <li class="DT_quiz__card DT_quiz__card--wide">
+                <a class="DT_quiz__link" href="/quiz/perfect-tree" aria-label="Take the quiz: find your perfect tree">
+                    <img class="DT_quiz__image" src="./img/quiz1.png" alt="" loading="lazy">
+                    <div class="DT_quiz__overlay">
+                        <h3 class="DT_quiz__card-title">Let's Find Your Perfect Tree</h3>
+                        <span class="DT_quiz__card-cta">Get Started</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_quiz__card">
+                <a class="DT_quiz__link" href="/quiz/wreaths" aria-label="Take the quiz: wreaths you'll love">
+                    <img class="DT_quiz__image" src="./img/quiz2.png" alt="" loading="lazy">
+                    <div class="DT_quiz__overlay">
+                        <h3 class="DT_quiz__card-title">Wreaths You'll Love</h3>
+                        <span class="DT_quiz__card-cta">Start Quiz</span>
+                    </div>
+                </a>
+            </li>
+
+            <li class="DT_quiz__card">
+                <a class="DT_quiz__link" href="/quiz/garlands" aria-label="Take the quiz: your ideal garlands">
+                    <img class="DT_quiz__image" src="./img/quiz3.png" alt="" loading="lazy">
+                    <div class="DT_quiz__overlay">
+                        <h3 class="DT_quiz__card-title">Your Ideal Garlands</h3>
+                        <span class="DT_quiz__card-cta">Start Quiz</span>
+                    </div>
+                </a>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+<style>
+    .DT_collectors {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_collectors *,
+    .DT_collectors *::before,
+    .DT_collectors *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_collectors__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_collectors__header {
+        text-align: center;
+        margin: 0 0 36px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .DT_collectors__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 32px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_collectors__subtitle {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 1.4;
+        color: #4a4a4a;
+        margin: 0;
+        max-width: 760px;
+        align-self: center;
+    }
+
+    .DT_collectors__grid {
+        list-style: none;
+        margin: 0 0 36px;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .DT_collectors__card {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        background-color: #FEF5EC;
+    }
+
+    .DT_collectors__media {
+        width: 100%;
+        aspect-ratio: 426 / 416;
+        overflow: hidden;
+        background-color: #efefef;
+    }
+
+    .DT_collectors__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .DT_collectors__card:hover .DT_collectors__image,
+    .DT_collectors__card:focus-within .DT_collectors__image {
+        transform: scale(1.04);
+    }
+
+    .DT_collectors__caption {
+        padding: 16px 24px 12px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        flex: 1;
+    }
+
+    .DT_collectors__card-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 1.3;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_collectors__card-text {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #555;
+        margin: 0;
+    }
+
+    /* CTA */
+    .DT_collectors__cta-wrap {
+        display: flex;
+        justify-content: center;
+    }
+
+    .DT_collectors__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 32px;
+        background-color: #A81E22;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .DT_collectors__btn:hover,
+    .DT_collectors__btn:focus-visible {
+        background-color: #690e14;
+        transform: translateY(-2px);
+    }
+
+    .DT_collectors__btn:focus-visible {
+        outline: 3px solid rgba(0, 0, 0, 0.4);
+        outline-offset: 3px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_collectors__grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+        .DT_collectors__grid > .DT_collectors__card:last-child {
+            grid-column: span 2;
+            max-width: 50%;
+            margin: 0 auto;
+            justify-self: center;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_collectors {
+            padding: 40px 0;
+        }
+        .DT_collectors__title {
+            font-size: 24px;
+            letter-spacing: 0.14em;
+        }
+        .DT_collectors__subtitle {
+            font-size: 16px;
+        }
+        .DT_collectors__grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+        .DT_collectors__grid > .DT_collectors__card:last-child {
+            grid-column: auto;
+            max-width: 100%;
+        }
+        .DT_collectors__card-title {
+            font-size: 20px;
+        }
+        .DT_collectors__card-text {
+            font-size: 15px;
+        }
+        .DT_collectors__btn {
+            width: 100%;
+            max-width: 320px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_collectors__image,
+        .DT_collectors__btn { transition: none; }
+        .DT_collectors__card:hover .DT_collectors__image,
+        .DT_collectors__card:focus-within .DT_collectors__image,
+        .DT_collectors__btn:hover,
+        .DT_collectors__btn:focus-visible { transform: none; }
+    }
+</style>
+
+<section class="DT_collectors" aria-labelledby="DT_collectors-title">
+    <div class="DT_collectors__container">
+        <div class="DT_collectors__header">
+            <h2 class="DT_collectors__title" id="DT_collectors-title">Collector's Corner</h2>
+            <p class="DT_collectors__subtitle">
+                Limited editions, numbered pieces, and designer originals for the Christmas Enthusiast.
+            </p>
+        </div>
+
+        <ul class="DT_collectors__grid">
+
+            <li class="DT_collectors__card">
+                <div class="DT_collectors__media">
+                    <img class="DT_collectors__image" src="./img/media1.png" alt="Mark Roberts Faerie collectible figurine" loading="lazy">
+                </div>
+                <div class="DT_collectors__caption">
+                    <h3 class="DT_collectors__card-title">Mark Roberts Faerie</h3>
+                    <p class="DT_collectors__card-text">Each piece hand-numbered</p>
+                </div>
+            </li>
+
+            <li class="DT_collectors__card">
+                <div class="DT_collectors__media">
+                    <img class="DT_collectors__image" src="./img/media2.png" alt="Jim Marvin decorated Christmas tree" loading="lazy">
+                </div>
+                <div class="DT_collectors__caption">
+                    <h3 class="DT_collectors__card-title">Jim Marvin</h3>
+                    <p class="DT_collectors__card-text">Exclusive designs you won't find anywhere else</p>
+                </div>
+            </li>
+
+            <li class="DT_collectors__card">
+                <div class="DT_collectors__media">
+                    <img class="DT_collectors__image" src="./img/media3.png" alt="Karen Didion character figurine" loading="lazy">
+                </div>
+                <div class="DT_collectors__caption">
+                    <h3 class="DT_collectors__card-title">Karen Didion</h3>
+                    <p class="DT_collectors__card-text">The character pieces enthusiasts year after year.</p>
+                </div>
+            </li>
+
+        </ul>
+
+        <div class="DT_collectors__cta-wrap">
+            <a href="/collections/collectors-corner" class="DT_collectors__btn">View Collections</a>
+        </div>
+    </div>
+</section>
+
+<style>
+    .DT_press {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_press *,
+    .DT_press *::before,
+    .DT_press *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_press__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_press__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: #1a1a1a;
+        margin: 0 0 36px;
+    }
+
+    .DT_press__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0;
+    }
+
+    .DT_press__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 24px;
+        padding: 0 32px;
+        border-right: 1px solid rgba(63, 33, 32, 0.75);
+    }
+
+    .DT_press__item:last-child {
+        border-right: none;
+    }
+
+    .DT_press__quote {
+        font-size: 18px;
+        line-height: 1.5;
+        color: #1a1a1a;
+        margin: 0;
+        max-width: 320px;
+    }
+
+    .DT_press__logo {
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .DT_press__logo img {
+        display: block;
+        height: 40px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_press__list {
+            grid-template-columns: 1fr;
+            gap: 36px;
+        }
+
+        .DT_press__item {
+            padding: 0 16px 36px;
+            border-right: none;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .DT_press__item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_press {
+            padding: 40px 0;
+        }
+
+        .DT_press__title {
+            font-size: 20px;
+            letter-spacing: 0.16em;
+            margin-bottom: 28px;
+        }
+
+        .DT_press__quote {
+            font-size: 16px;
+        }
+    }
+</style>
+
+<section class="DT_press" aria-labelledby="DT_press-title">
+    <div class="DT_press__container">
+        <h2 class="DT_press__title" id="DT_press-title">Featured in</h2>
+
+        <ul class="DT_press__list">
+
+            <li class="DT_press__item">
+                <p class="DT_press__quote">
+                    Lorem ipsum dolor sit amet consectetur. Sodales pellentesque nulla felis diam dolor et urna.
+                </p>
+                <div class="DT_press__logo">
+                    <img src="./img/logo1.png" alt="Fox News" loading="lazy">
+                </div>
+            </li>
+
+            <li class="DT_press__item">
+                <p class="DT_press__quote">
+                    Lorem ipsum dolor sit amet consectetur. Sodales pellentesque nulla felis diam dolor et urna.
+                </p>
+                <div class="DT_press__logo">
+                    <img src="./img/logo2.png" alt="Miami Herald" loading="lazy">
+                </div>
+            </li>
+
+            <li class="DT_press__item">
+                <p class="DT_press__quote">
+                    Lorem ipsum dolor sit amet consectetur. Sodales pellentesque nulla felis diam dolor et urna.
+                </p>
+                <div class="DT_press__logo">
+                    <img src="./img/logo3.png" alt="USA Today" loading="lazy">
+                </div>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+<style>
+    .DT_testimonials {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_testimonials *,
+    .DT_testimonials *::before,
+    .DT_testimonials *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_testimonials__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_testimonials__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        line-height: 1.35;
+        color: #1a1a1a;
+        margin: 0 0 36px;
+        max-width: 880px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .DT_testimonials__grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+
+    .DT_testimonials__card {
+        display: flex;
+        flex-direction: column;
+        background-color: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        padding: 24px 24px 22px;
+        gap: 14px;
+    }
+
+    .DT_testimonials__header {
+        display: grid;
+        grid-template-columns: 56px 1fr;
+        column-gap: 14px;
+        align-items: center;
+    }
+
+    .DT_testimonials__avatar {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        overflow: hidden;
+        background-color: #efefef;
+    }
+
+    .DT_testimonials__avatar img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .DT_testimonials__name {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.2;
+        margin: 0;
+        color: #1a1a1a;
+        align-self: end;
+    }
+
+    .DT_testimonials__job {
+        font-size: 14px;
+        line-height: 1.3;
+        color: #555;
+        margin: 2px 0 0;
+        align-self: start;
+    }
+
+    .DT_testimonials__stars {
+        display: inline-flex;
+        gap: 2px;
+        font-size: 16px;
+        line-height: 1;
+        color: #1a1a1a;
+        letter-spacing: 1px;
+    }
+
+    .DT_testimonials__star--empty {
+        color: #c8c8c8;
+    }
+
+    .DT_testimonials__review {
+        font-size: 16px;
+        line-height: 1.55;
+        color: #1a1a1a;
+        margin: 0;
+        flex: 1;
+    }
+
+    .DT_testimonials__divider {
+        border: 0;
+        border-top: 1px solid rgba(0, 0, 0, 0.12);
+        margin: 4px 0 0;
+    }
+
+    .DT_testimonials__cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 14px;
+        font-weight: 500;
+        color: #c8202c;
+        text-decoration: none;
+        align-self: flex-start;
+        transition: color 0.2s ease;
+    }
+
+    .DT_testimonials__cta::after {
+        content: '›';
+        font-size: 16px;
+        line-height: 1;
+        margin-left: 2px;
+    }
+
+    .DT_testimonials__cta:hover,
+    .DT_testimonials__cta:focus-visible {
+        color: #a51a23;
+    }
+
+    .DT_testimonials__cta:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: 3px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_testimonials__grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_testimonials {
+            padding: 40px 0;
+        }
+        .DT_testimonials__title {
+            font-size: 20px;
+            margin-bottom: 28px;
+        }
+        .DT_testimonials__name {
+            font-size: 18px;
+        }
+    }
+</style>
+
+<section class="DT_testimonials" aria-labelledby="DT_testimonials-title">
+    <div class="DT_testimonials__container">
+        <h2 class="DT_testimonials__title" id="DT_testimonials-title">
+            What customers say once their home finally looks the way they always pictured it
+        </h2>
+
+        <ul class="DT_testimonials__grid">
+
+            <li class="DT_testimonials__card">
+                <div class="DT_testimonials__header">
+                    <div class="DT_testimonials__avatar">
+                        <img src="customer-1.jpg" alt="" loading="lazy">
+                    </div>
+                    <h3 class="DT_testimonials__name">Name Goes Here</h3>
+                    <p class="DT_testimonials__job">Job Title</p>
+                </div>
+                <div class="DT_testimonials__stars" aria-label="Rated 5 out of 5 stars">
+                    <span aria-hidden="true">★★★★★</span>
+                </div>
+                <p class="DT_testimonials__review">
+                    Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat. Imperdiet suscipit quam suspendisse rhoncus sollicitudin etiam id sed. Lorem scelerisque condimentum purus faucibus velit at consectetur ut eget.
+                </p>
+                <hr class="DT_testimonials__divider">
+                <a class="DT_testimonials__cta" href="/products/item-name">Shop (Item) Now</a>
+            </li>
+
+            <li class="DT_testimonials__card">
+                <div class="DT_testimonials__header">
+                    <div class="DT_testimonials__avatar">
+                        <img src="customer-2.jpg" alt="" loading="lazy">
+                    </div>
+                    <h3 class="DT_testimonials__name">Name Goes Here</h3>
+                    <p class="DT_testimonials__job">Job Title</p>
+                </div>
+                <div class="DT_testimonials__stars" aria-label="Rated 5 out of 5 stars">
+                    <span aria-hidden="true">★★★★★</span>
+                </div>
+                <p class="DT_testimonials__review">
+                    Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat. Imperdiet suscipit quam suspendisse rhoncus sollicitudin etiam id sed. Lorem scelerisque condimentum purus faucibus velit at consectetur ut eget.
+                </p>
+                <hr class="DT_testimonials__divider">
+                <a class="DT_testimonials__cta" href="/products/item-name">Shop (Item) Now</a>
+            </li>
+
+            <li class="DT_testimonials__card">
+                <div class="DT_testimonials__header">
+                    <div class="DT_testimonials__avatar">
+                        <img src="customer-3.jpg" alt="" loading="lazy">
+                    </div>
+                    <h3 class="DT_testimonials__name">Name Goes Here</h3>
+                    <p class="DT_testimonials__job">Job Title</p>
+                </div>
+                <div class="DT_testimonials__stars" aria-label="Rated 5 out of 5 stars">
+                    <span aria-hidden="true">★★★★★</span>
+                </div>
+                <p class="DT_testimonials__review">
+                    Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat. Imperdiet suscipit quam suspendisse rhoncus sollicitudin etiam id sed. Lorem scelerisque condimentum purus faucibus velit at consectetur ut eget.
+                </p>
+                <hr class="DT_testimonials__divider">
+                <a class="DT_testimonials__cta" href="/products/item-name">Shop (Item) Now</a>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+
+<style>
+    .DT_instagram {
+        padding: 48px 0 80px;
+        background-color: #FEF5EC;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_instagram *,
+    .DT_instagram *::before,
+    .DT_instagram *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_instagram__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_instagram__header {
+        text-align: center;
+        margin: 0 0 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .DT_instagram__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_instagram__subtitle {
+        font-size: 20px;
+        line-height: 1.45;
+        color: #1a1a1a;
+        margin: 0;
+        max-width: 720px;
+        align-self: center;
+    }
+    
+    .DT_instagram__subtitle a{
+        color: #1a1a1a;
+    }
+
+    /* Scroll container — relative so arrows can be positioned over it */
+    .DT_instagram__viewport {
+        position: relative;
+    }
+
+    /* Scroll wrapper handles the horizontal scrolling */
+    .DT_instagram__scroller {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        cursor: grab;
+    }
+
+    .DT_instagram__scroller:active {
+        cursor: grabbing;
+    }
+
+    .DT_instagram__scroller::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* The strip is a flex row that can grow wider than the viewport */
+    .DT_instagram__strip {
+        list-style: none;
+        margin: 0;
+        padding: 0 24px;
+        display: flex;
+        gap: 16px;
+        width: max-content;
+    }
+
+    .DT_instagram__item {
+        margin: 0;
+        flex: 0 0 auto;
+        width: 300px;
+        scroll-snap-align: start;
+    }
+
+    .DT_instagram__link {
+        display: block;
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        background-color: #efefef;
+        text-decoration: none;
+        user-select: none;
+    }
+
+    .DT_instagram__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+        pointer-events: none; /* lets drag work without picking up images */
+    }
+
+    .DT_instagram__link:hover .DT_instagram__image,
+    .DT_instagram__link:focus-visible .DT_instagram__image {
+        transform: scale(1.04);
+    }
+
+    .DT_instagram__link::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0);
+        transition: background-color 0.25s ease;
+        pointer-events: none;
+    }
+
+    .DT_instagram__link:hover::after,
+    .DT_instagram__link:focus-visible::after {
+        background-color: rgba(0, 0, 0, 0.15);
+    }
+
+    .DT_instagram__link:focus-visible {
+        outline: 3px solid #c8202c;
+        outline-offset: 3px;
+    }
+
+    /* Nav buttons */
+    .DT_instagram__nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 44px;
+        height: 44px;
+        border-radius: 999px;
+        background-color: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        color: #1a1a1a;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 2;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .DT_instagram__nav--prev { left: 12px; }
+    .DT_instagram__nav--next { right: 12px; }
+
+    .DT_instagram__nav:hover:not(:disabled),
+    .DT_instagram__nav:focus-visible {
+        background-color: #1a1a1a;
+        color: #ffffff;
+    }
+
+    .DT_instagram__nav:focus-visible {
+        outline: 3px solid #c8202c;
+        outline-offset: 3px;
+    }
+
+    .DT_instagram__nav:disabled {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .DT_instagram__nav svg {
+        width: 18px;
+        height: 18px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_instagram__subtitle { font-size: 17px; }
+        .DT_instagram__item { width: 200px; }
+        .DT_instagram__strip { gap: 12px; padding: 0 16px; }
+        .DT_instagram__nav { width: 38px; height: 38px; }
+    }
+
+    @media (max-width: 600px) {
+        .DT_instagram { padding: 36px 0 44px; }
+        .DT_instagram__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+        }
+        .DT_instagram__subtitle { font-size: 15px; }
+        .DT_instagram__item { width: 170px; }
+        .DT_instagram__strip { gap: 10px; }
+        /* Hide arrows on touch devices — swipe is more natural */
+        .DT_instagram__nav { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_instagram__scroller { scroll-behavior: auto; }
+        .DT_instagram__image,
+        .DT_instagram__link::after,
+        .DT_instagram__nav { transition: none; }
+        .DT_instagram__link:hover .DT_instagram__image,
+        .DT_instagram__link:focus-visible .DT_instagram__image { transform: none; }
+    }
+</style>
+
+<section class="DT_instagram" aria-labelledby="DT_instagram-title">
+    <div class="DT_instagram__container">
+        <div class="DT_instagram__header">
+            <h2 class="DT_instagram__title" id="DT_instagram-title">See how it all comes together</h2>
+            <p class="DT_instagram__subtitle">
+                Follow <a href="https://www.instagram.com/thechristmaspalace/" target="_blank" rel="noopener">@thechristmaspalace</a> for room reveals, styling ideas, and what's new.
+            </p>
+        </div>
+    </div>
+
+    <div class="DT_instagram__viewport">
+        <button type="button" class="DT_instagram__nav DT_instagram__nav--prev" data-instagram-prev aria-label="Scroll left" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+
+        <div class="DT_instagram__scroller" data-instagram-scroller>
+            <ul class="DT_instagram__strip" aria-label="Recent Instagram posts">
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example1/" target="_blank" rel="noopener" aria-label="View Instagram post 1">
+                        <img class="DT_instagram__image" src="./img/inst1.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example2/" target="_blank" rel="noopener" aria-label="View Instagram post 2">
+                        <img class="DT_instagram__image" src="./img/inst2.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example3/" target="_blank" rel="noopener" aria-label="View Instagram post 3">
+                        <img class="DT_instagram__image" src="./img/inst3.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example4/" target="_blank" rel="noopener" aria-label="View Instagram post 4">
+                        <img class="DT_instagram__image" src="./img/inst1.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example5/" target="_blank" rel="noopener" aria-label="View Instagram post 5">
+                        <img class="DT_instagram__image" src="./img/inst2.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example6/" target="_blank" rel="noopener" aria-label="View Instagram post 6">
+                        <img class="DT_instagram__image" src="./img/inst3.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example7/" target="_blank" rel="noopener" aria-label="View Instagram post 7">
+                        <img class="DT_instagram__image" src="./img/inst3.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example8/" target="_blank" rel="noopener" aria-label="View Instagram post 8">
+                        <img class="DT_instagram__image" src="./img/inst1.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example8/" target="_blank" rel="noopener" aria-label="View Instagram post 8">
+                        <img class="DT_instagram__image" src="./img/inst1.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+                <li class="DT_instagram__item">
+                    <a class="DT_instagram__link" href="https://www.instagram.com/p/example8/" target="_blank" rel="noopener" aria-label="View Instagram post 8">
+                        <img class="DT_instagram__image" src="./img/inst1.png" alt="" loading="lazy">
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+        <button type="button" class="DT_instagram__nav DT_instagram__nav--next" data-instagram-next aria-label="Scroll right">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+</section>
+
+<script>
+(function () {
+    const sections = document.querySelectorAll('.DT_instagram');
+    sections.forEach(initScroller);
+
+    function initScroller(section) {
+        const scroller = section.querySelector('[data-instagram-scroller]');
+        const prevBtn = section.querySelector('[data-instagram-prev]');
+        const nextBtn = section.querySelector('[data-instagram-next]');
+        if (!scroller) return;
+
+        const SCROLL_DISTANCE = 260; // matches one item + gap
+
+        // ── Arrow buttons ────────────────────────────────────────────────
+        prevBtn?.addEventListener('click', () => {
+            scroller.scrollBy({ left: -SCROLL_DISTANCE, behavior: 'smooth' });
+        });
+        nextBtn?.addEventListener('click', () => {
+            scroller.scrollBy({ left: SCROLL_DISTANCE, behavior: 'smooth' });
+        });
+
+        // ── Update arrow state based on scroll position ──────────────────
+        function updateArrows() {
+            const max = scroller.scrollWidth - scroller.clientWidth;
+            const x = scroller.scrollLeft;
+            if (prevBtn) prevBtn.disabled = x <= 1;
+            if (nextBtn) nextBtn.disabled = x >= max - 1;
+        }
+        scroller.addEventListener('scroll', updateArrows, { passive: true });
+        window.addEventListener('resize', updateArrows);
+        updateArrows();
+
+        // ── Mouse wheel: convert vertical scroll to horizontal ───────────
+        // Only when the user is actually scrolling vertically (not horizontally
+        // already, which trackpads can do natively)
+        scroller.addEventListener('wheel', (e) => {
+            if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return; // already horizontal
+            const max = scroller.scrollWidth - scroller.clientWidth;
+            const x = scroller.scrollLeft;
+            const goingDown = e.deltaY > 0;
+            // Don't hijack the page scroll when we're at an edge
+            if ((goingDown && x >= max - 1) || (!goingDown && x <= 1)) return;
+            e.preventDefault();
+            scroller.scrollLeft += e.deltaY;
+        }, { passive: false });
+
+        // ── Click-and-drag to scroll (desktop) ───────────────────────────
+        let isDown = false;
+        let startX = 0;
+        let startScrollLeft = 0;
+        let dragMoved = 0;
+
+        scroller.addEventListener('pointerdown', (e) => {
+            // Only respond to primary mouse button or touch
+            if (e.pointerType === 'mouse' && e.button !== 0) return;
+            isDown = true;
+            startX = e.pageX;
+            startScrollLeft = scroller.scrollLeft;
+            dragMoved = 0;
+            scroller.style.scrollSnapType = 'none'; // disable snap during drag
+        });
+
+        scroller.addEventListener('pointermove', (e) => {
+            if (!isDown) return;
+            const dx = e.pageX - startX;
+            dragMoved = Math.abs(dx);
+            scroller.scrollLeft = startScrollLeft - dx;
+        });
+
+        function endDrag() {
+            if (!isDown) return;
+            isDown = false;
+            scroller.style.scrollSnapType = '';
+        }
+        scroller.addEventListener('pointerup', endDrag);
+        scroller.addEventListener('pointercancel', endDrag);
+        scroller.addEventListener('pointerleave', endDrag);
+
+        // Suppress link clicks if the user dragged
+        scroller.addEventListener('click', (e) => {
+            if (dragMoved > 5) {
+                e.preventDefault();
+                e.stopPropagation();
+                dragMoved = 0;
+            }
+        }, true);
+    }
+})();
+</script>
+
+
+
+</body>
+</html>

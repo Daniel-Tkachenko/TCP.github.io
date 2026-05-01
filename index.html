@@ -2834,6 +2834,569 @@
 </script>
 
 
+<style>
+    .DT_faq {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_faq *,
+    .DT_faq *::before,
+    .DT_faq *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_faq__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_faq__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0 0 36px;
+    }
+
+    .DT_faq__columns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 24px;
+        align-items: start;
+    }
+
+    .DT_faq__col {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .DT_faq__item {
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        background-color: #ffffff;
+        transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .DT_faq__item[open] {
+        background-color: #FEF5EC;
+        border-color: #e8d6bf;
+    }
+
+    .DT_faq__summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 18px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.3;
+        color: #1a1a1a;
+    }
+
+    .DT_faq__summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .DT_faq__summary:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: -2px;
+    }
+
+    .DT_faq__chevron {
+        flex-shrink: 0;
+        width: 18px;
+        height: 18px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: transform 0.25s ease;
+    }
+
+    .DT_faq__item[open] .DT_faq__chevron {
+        transform: rotate(180deg);
+    }
+
+    .DT_faq__answer {
+        padding: 0 22px 18px;
+        font-size: 16px;
+        line-height: 1.6;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .DT_faq__columns {
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .DT_faq__summary {
+            padding: 16px 18px;
+            font-size: 18px;
+        }
+
+        .DT_faq__answer {
+            padding: 0 18px 16px;
+            font-size: 15px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .DT_faq {
+            padding: 40px 0;
+        }
+        .DT_faq__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+            margin-bottom: 28px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_faq__item,
+        .DT_faq__chevron { transition: none; }
+    }
+</style>
+
+<section class="DT_faq" aria-labelledby="DT_faq-title">
+    <div class="DT_faq__container">
+        <h2 class="DT_faq__title" id="DT_faq-title">Questions before you buy?</h2>
+
+        <div class="DT_faq__columns">
+
+            <div class="DT_faq__col">
+
+                <details class="DT_faq__item" open>
+                    <summary class="DT_faq__summary">
+                        <span>Question 1</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat. Imperdiet suscipit quam suspendisse rhoncus sollicitudin etiam id sed. Lorem scelerisque condimentum purus faucibus velit at consectetur ut eget.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 2</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 3</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 4</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+            </div>
+
+            <div class="DT_faq__col">
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 5</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 6</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 7</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 8</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    .DT_footer {
+        padding: 56px 0 28px;
+        background-color: #f8ece0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_footer *,
+    .DT_footer *::before,
+    .DT_footer *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_footer__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    /* Top grid */
+    .DT_footer__grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr 1.4fr;
+        gap: 40px;
+        padding-bottom: 40px;
+    }
+
+    .DT_footer__col {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .DT_footer__heading {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 120%;
+        color: #3F2120;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #1a1a1a;
+        margin: 0 0 4px;
+    }
+
+    .DT_footer__text {
+        font-size: 16px;
+        line-height: 1.55;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_footer__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .DT_footer__link {
+        font-size: 16px;
+        line-height: 1.4;
+        color: #1a1a1a;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+    .DT_footer__link:hover,
+    .DT_footer__link:focus-visible {
+        color: #c8202c;
+    }
+
+    .DT_footer__link:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: 2px;
+    }
+
+    /* Newsletter form */
+    .DT_footer__form {
+        display: flex;
+        align-items: stretch;
+        gap: 0;
+        max-width: 360px;
+    }
+
+    .DT_footer__input {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 14px;
+        font: inherit;
+        font-size: 16px;
+        color: #1a1a1a;
+        background-color: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        outline: none;
+    }
+
+    .DT_footer__input:focus {
+        border-color: #1a1a1a;
+    }
+
+    .DT_footer__submit {
+        padding: 10px 22px;
+        background-color: #c8202c;
+        color: #ffffff;
+        border: 1px solid #c8202c;
+        font: inherit;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .DT_footer__submit:hover,
+    .DT_footer__submit:focus-visible {
+        background-color: #a51a23;
+        border-color: #a51a23;
+    }
+
+    .DT_footer__submit:focus-visible {
+        outline: 2px solid #1a1a1a;
+        outline-offset: 2px;
+    }
+
+    /* Social icons */
+    .DT_footer__social {
+        list-style: none;
+        margin: 4px 0 0;
+        padding: 0;
+        display: flex;
+        gap: 16px;
+    }
+
+    .DT_footer__social-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        color: #1a1a1a;
+        transition: color 0.2s ease;
+    }
+
+    .DT_footer__social-link:hover,
+    .DT_footer__social-link:focus-visible {
+        color: #c8202c;
+    }
+
+    .DT_footer__social-link:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: 4px;
+        border-radius: 2px;
+    }
+
+    .DT_footer__social-link svg {
+        width: 22px;
+        height: 22px;
+        fill: currentColor;
+    }
+
+    /* Bottom bar */
+    .DT_footer__bottom {
+        border-top: 1px solid rgba(0, 0, 0, 0.15);
+        padding-top: 24px;
+        text-align: center;
+    }
+
+    .DT_footer__copyright {
+        font-size: 14px;
+        line-height: 1.4;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_footer__grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 32px 24px;
+        }
+    }
+
+    @media (max-width: 540px) {
+        .DT_footer {
+            padding: 40px 0 24px;
+        }
+
+        .DT_footer__grid {
+            grid-template-columns: 1fr;
+            gap: 28px;
+        }
+
+        .DT_footer__form {
+            max-width: 100%;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_footer__link,
+        .DT_footer__submit,
+        .DT_footer__social-link { transition: none; }
+    }
+</style>
+
+<footer class="DT_footer">
+    <div class="DT_footer__container">
+
+        <div class="DT_footer__grid">
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">About The Christmas Palace</h3>
+                <p class="DT_footer__text">Curating beautiful, timeless pieces for your home.</p>
+            </div>
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">Customer Service</h3>
+                <ul class="DT_footer__list">
+                    <li><a class="DT_footer__link" href="/contact">Contact Us</a></li>
+                    <li><a class="DT_footer__link" href="/policies/shipping-policy">Shipping &amp; Returns</a></li>
+                    <li><a class="DT_footer__link" href="/pages/faq">FAQ</a></li>
+                    <li><a class="DT_footer__link" href="/pages/design-services">Design Services</a></li>
+                    <li><a class="DT_footer__link" href="/pages/design-system">Design System</a></li>
+                </ul>
+            </div>
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">Shop</h3>
+                <ul class="DT_footer__list">
+                    <li><a class="DT_footer__link" href="/collections/new-arrivals">New Arrivals</a></li>
+                    <li><a class="DT_footer__link" href="/collections/best-sellers">Best Sellers</a></li>
+                    <li><a class="DT_footer__link" href="/collections/sale">Sale</a></li>
+                </ul>
+            </div>
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">Stay Connected</h3>
+                <p class="DT_footer__text">Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form class="DT_footer__form" action="/newsletter" method="post" novalidate>
+                    <label class="visually-hidden" for="DT_footer-email">Email address</label>
+                    <input
+                        id="DT_footer-email"
+                        class="DT_footer__input"
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                    <button type="submit" class="DT_footer__submit">Join</button>
+                </form>
+
+                <ul class="DT_footer__social" aria-label="Social media links">
+                    <li>
+                        <a class="DT_footer__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.6-.07 4.85c-.06 1.17-.26 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.42-1.27.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.06-1.8-.26-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.42-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.06-1.17.26-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.95c-3.15 0-3.5 0-4.74.07-1.07.05-1.65.23-2.04.38-.5.2-.86.44-1.24.82-.38.38-.62.74-.82 1.24-.15.4-.33.97-.38 2.04-.06 1.24-.07 1.6-.07 4.74s0 3.5.07 4.74c.05 1.07.23 1.65.38 2.04.2.5.44.86.82 1.24.38.38.74.62 1.24.82.4.15.97.33 2.04.38 1.24.06 1.6.07 4.74.07s3.5 0 4.74-.07c1.07-.05 1.65-.23 2.04-.38.5-.2.86-.44 1.24-.82.38-.38.62-.74.82-1.24.15-.4.33-.97.38-2.04.06-1.24.07-1.6.07-4.74s0-3.5-.07-4.74c-.05-1.07-.23-1.65-.38-2.04-.2-.5-.44-.86-.82-1.24-.38-.38-.74-.62-1.24-.82-.4-.15-.97-.33-2.04-.38-1.24-.06-1.6-.07-4.74-.07zm0 3.32a4.53 4.53 0 1 1 0 9.06 4.53 4.53 0 0 1 0-9.06zm0 1.95a2.58 2.58 0 1 0 0 5.16 2.58 2.58 0 0 0 0-5.16zm5.78-2.18a1.06 1.06 0 1 1-2.12 0 1.06 1.06 0 0 1 2.12 0z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="DT_footer__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M14 7h2.5V4h-2.5C12 4 10.5 5.5 10.5 7.5V10H8v3h2.5v8h3v-8H16l.5-3h-3V8c0-.55.45-1 1-1z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="DT_footer__social-link" href="https://www.twitter.com/" target="_blank" rel="noopener" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M22 5.92a8.2 8.2 0 0 1-2.36.65 4.12 4.12 0 0 0 1.81-2.27 8.22 8.22 0 0 1-2.61 1 4.1 4.1 0 0 0-7 3.74A11.65 11.65 0 0 1 3.4 4.78a4.1 4.1 0 0 0 1.27 5.47 4.07 4.07 0 0 1-1.86-.51v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 2 18.45a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.25 11.68-11.68 0-.18 0-.36-.01-.53A8.32 8.32 0 0 0 22 5.92z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="DT_footer__bottom">
+            <p class="DT_footer__copyright">&copy; 2026 The Christmas Palace. All rights reserved.</p>
+        </div>
+
+    </div>
+
+    <span class="visually-hidden" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;"></span>
+</footer>
+
+<style>
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+</style>
+
 
 </body>
 </html>

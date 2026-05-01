@@ -1,0 +1,2603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="From custom-designed nutcrackers to designer collectible pieces, The Christmas Palace is where decorators have shopped since 1992.">
+    <title>Wow! magical. — The Christmas Palace</title>
+
+    <style>
+        :root {
+            --DT-color-text: #ffffff;
+            --DT-color-btn-bg: #A81E22;
+            --DT-color-btn-bg-hover: #690e14;
+            --DT-color-btn-text: #ffffff;
+            --DT-font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+            --DT-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--DT-font-sans);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .DT_container {
+            width: 100%;
+            max-width: 1340px;
+            margin: 0 auto;
+            padding: 0 22px;
+        }
+
+        /* Hero */
+        .DT_image-hero {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background-image: url('./img/hero.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: var(--DT-color-text);
+            padding: 80px 0;
+        }
+
+        .DT_image-hero__container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .DT_image-hero__content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 480px;
+        }
+
+        .DT_image-hero__title {
+            font-family: var(--DT-font-serif);
+            font-size: 64px;
+            font-weight: 600;
+            line-height: 1.05;
+            letter-spacing: -0.01em;
+            margin: 0;
+            color: var(--DT-color-text);
+        }
+
+        .DT_image-hero__text {
+            font-size: 18px;
+            line-height: 1.55;
+            margin: 0;
+            font-weight: 400;
+            color: var(--DT-color-text);
+        }
+
+        .DT_image-hero__btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            align-self: flex-start;
+            padding: 14px 32px;
+            margin-top: 8px;
+            background-color: var(--DT-color-btn-bg);
+            color: var(--DT-color-btn-text);
+            border: 1px solid transparent;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: background-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .DT_image-hero__btn:hover,
+        .DT_image-hero__btn:focus-visible {
+            background-color: var(--DT-color-btn-bg-hover);
+            transform: translateY(-2px);
+        }
+
+        .DT_image-hero__btn:focus-visible {
+            outline: 3px solid rgba(255, 255, 255, 0.6);
+            outline-offset: 3px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .DT_image-hero {
+                min-height: 460px;
+                padding: 60px 0;
+            }
+            .DT_image-hero__container {
+                justify-content: flex-start;
+            }
+            .DT_image-hero__content {
+                max-width: 100%;
+            }
+            .DT_image-hero__title {
+                font-size: 36px;
+            }
+            .DT_image-hero__text {
+                font-size: 15px;
+            }
+            .DT_image-hero__btn {
+                width: 100%;
+                max-width: 320px;
+                font-size: 14px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .DT_image-hero__btn { transition: none; }
+            .DT_image-hero__btn:hover,
+            .DT_image-hero__btn:focus-visible { transform: none; }
+        }
+    </style>
+</head>
+<body>
+
+<style>
+    .DT_pdp {
+        padding: 40px 0 64px;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_pdp *,
+    .DT_pdp *::before,
+    .DT_pdp *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_pdp__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+
+    .DT_pdp__grid {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 48px;
+        align-items: start;
+    }
+
+    /* ──────────────────────────────────────────────────────────────────
+       Gallery column
+       ────────────────────────────────────────────────────────────────── */
+    .DT_pdp__gallery {
+        display: grid;
+        grid-template-columns: 80px 1fr;
+        gap: 16px;
+        align-items: start;
+    }
+
+    .DT_pdp__thumbs {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .DT_pdp__thumb {
+        margin: 0;
+    }
+
+    .DT_pdp__thumb-btn {
+        width: 80px;
+        height: 80px;
+        padding: 0;
+        background: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.15);
+        cursor: pointer;
+        overflow: hidden;
+        display: block;
+        transition: border-color 0.2s ease;
+    }
+
+    .DT_pdp__thumb-btn:hover,
+    .DT_pdp__thumb-btn[aria-selected="true"] {
+        border-color: #1a1a1a;
+    }
+
+    .DT_pdp__thumb-btn img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .DT_pdp__main-image {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        background-color: #fafafa;
+        overflow: hidden;
+    }
+
+    .DT_pdp__main-image img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* Accordions below gallery */
+    .DT_pdp__accordion {
+        margin-top: 32px;
+    }
+
+    .DT_pdp__details {
+        border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .DT_pdp__details:first-child {
+        border-top: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .DT_pdp__summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 18px 4px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 16px;
+        font-weight: 700;
+        color: #1a1a1a;
+    }
+
+    .DT_pdp__summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .DT_pdp__summary:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: -2px;
+    }
+
+    .DT_pdp__chevron {
+        flex-shrink: 0;
+        width: 16px;
+        height: 16px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: transform 0.25s ease;
+    }
+
+    .DT_pdp__details[open] .DT_pdp__chevron {
+        transform: rotate(180deg);
+    }
+
+    .DT_pdp__details-body {
+        padding: 0 4px 18px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #444;
+        margin: 0;
+    }
+
+    /* ──────────────────────────────────────────────────────────────────
+       Info column
+       ────────────────────────────────────────────────────────────────── */
+    .DT_pdp__info {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .DT_pdp__collection {
+        font-size: 14px;
+        font-weight: 600;
+        color: #1a1a1a;
+        text-transform: none;
+        margin: 0;
+    }
+
+    .DT_pdp__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 40px;
+        font-weight: 500;
+        font-style: italic;
+        line-height: 1.15;
+        color: #1a1a1a;
+        margin: -16px 0 0;
+    }
+
+    .DT_pdp__rating {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin: -8px 0 0;
+        font-size: 14px;
+        color: #1a1a1a;
+    }
+
+    .DT_pdp__stars {
+        display: inline-flex;
+        gap: 1px;
+        font-size: 16px;
+        color: #1a1a1a;
+        letter-spacing: 1px;
+    }
+
+    .DT_pdp__star--empty {
+        color: #c8c8c8;
+    }
+
+    .DT_pdp__rating-count {
+        color: #555;
+    }
+
+    /* Price */
+    .DT_pdp__price {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        margin: -8px 0 0;
+    }
+
+    .DT_pdp__price-sale {
+        font-size: 22px;
+        font-weight: 600;
+        color: #c8202c;
+    }
+
+    .DT_pdp__price-original {
+        font-size: 16px;
+        color: #999;
+        text-decoration: line-through;
+    }
+
+    .DT_pdp__price-save {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        background-color: #c8202c;
+        color: #ffffff;
+    }
+
+    /* Color swatches */
+    .DT_pdp__option-label {
+        font-size: 14px;
+        font-weight: 700;
+        color: #1a1a1a;
+        margin: 0 0 -12px;
+    }
+
+    .DT_pdp__swatches {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .DT_pdp__swatch-btn {
+        width: 78px;
+        height: 78px;
+        padding: 0;
+        background: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.15);
+        cursor: pointer;
+        overflow: hidden;
+        display: block;
+        transition: border-color 0.2s ease;
+    }
+
+    .DT_pdp__swatch-btn:hover {
+        border-color: #888;
+    }
+
+    .DT_pdp__swatch-btn[aria-pressed="true"],
+    .DT_pdp__swatch-btn:focus-visible {
+        border-color: #c8202c;
+        border-width: 2px;
+    }
+
+    .DT_pdp__swatch-btn img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* Qty + Add to cart */
+    .DT_pdp__purchase {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 10px;
+    }
+
+    .DT_pdp__qty {
+        display: inline-flex;
+        align-items: stretch;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+    }
+
+    .DT_pdp__qty-btn {
+        width: 38px;
+        background: transparent;
+        border: 0;
+        font-size: 18px;
+        font-weight: 600;
+        color: #1a1a1a;
+        cursor: pointer;
+        line-height: 1;
+    }
+
+    .DT_pdp__qty-btn:hover { background: rgba(0, 0, 0, 0.05); }
+    .DT_pdp__qty-btn:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: -2px;
+    }
+
+    .DT_pdp__qty-input {
+        width: 50px;
+        text-align: center;
+        border: 0;
+        font: inherit;
+        font-size: 16px;
+        font-weight: 600;
+        color: #1a1a1a;
+        background: transparent;
+        outline: none;
+        -moz-appearance: textfield;
+    }
+    .DT_pdp__qty-input::-webkit-outer-spin-button,
+    .DT_pdp__qty-input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    .DT_pdp__add-to-cart {
+        padding: 14px 24px;
+        background-color: #c8202c;
+        color: #ffffff;
+        border: 0;
+        cursor: pointer;
+        font: inherit;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        transition: background-color 0.2s ease;
+    }
+
+    .DT_pdp__add-to-cart:hover,
+    .DT_pdp__add-to-cart:focus-visible {
+        background-color: #a51a23;
+    }
+
+    .DT_pdp__add-to-cart:focus-visible {
+        outline: 3px solid rgba(0, 0, 0, 0.4);
+        outline-offset: 2px;
+    }
+
+    /* Shipping badges */
+    .DT_pdp__badges {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .DT_pdp__badge {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 16px;
+        border: 1px solid rgba(0, 0, 0, 0.15);
+        background-color: #ffffff;
+    }
+
+    .DT_pdp__badge-icon {
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 1.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        margin-top: 2px;
+        color: #1a1a1a;
+    }
+
+    .DT_pdp__badge-text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .DT_pdp__badge-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.3;
+    }
+
+    .DT_pdp__badge-sub {
+        font-size: 12px;
+        color: #666;
+        line-height: 1.3;
+    }
+
+    /* Why you'll love panel */
+    .DT_pdp__love {
+        margin-top: 8px;
+        padding: 32px 28px;
+        background-color: #f8ece0;
+        text-align: center;
+    }
+
+    .DT_pdp__love-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 22px;
+        font-weight: 500;
+        font-style: italic;
+        color: #1a1a1a;
+        margin: 0 0 24px;
+    }
+
+    .DT_pdp__love-grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 16px;
+    }
+
+    .DT_pdp__love-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .DT_pdp__love-icon {
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .DT_pdp__love-icon img {
+        max-height: 60px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .DT_pdp__love-text {
+        font-size: 14px;
+        line-height: 1.4;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    /* ──────────────────────────────────────────────────────────────────
+       Responsive
+       ────────────────────────────────────────────────────────────────── */
+    @media (max-width: 900px) {
+        .DT_pdp__grid {
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        .DT_pdp__title {
+            font-size: 32px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_pdp { padding: 24px 0 48px; }
+
+        .DT_pdp__gallery {
+            grid-template-columns: 1fr;
+        }
+
+        .DT_pdp__thumbs {
+            flex-direction: row;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+
+        .DT_pdp__thumbs::-webkit-scrollbar { display: none; }
+
+        .DT_pdp__thumb-btn {
+            width: 68px;
+            height: 68px;
+            flex: 0 0 auto;
+        }
+
+        .DT_pdp__title { font-size: 26px; }
+
+        .DT_pdp__swatch-btn {
+            width: 60px;
+            height: 60px;
+        }
+
+        .DT_pdp__purchase {
+            grid-template-columns: 1fr;
+        }
+
+        .DT_pdp__badges {
+            grid-template-columns: 1fr;
+        }
+
+        .DT_pdp__love-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+</style>
+
+<section class="DT_pdp" aria-labelledby="DT_pdp-title">
+    <div class="DT_pdp__container">
+        <div class="DT_pdp__grid">
+
+            <!-- Gallery + accordions -->
+            <div class="DT_pdp__gallery-wrap">
+                <div class="DT_pdp__gallery">
+                    <ul class="DT_pdp__thumbs" aria-label="Product image thumbnails">
+                        <li class="DT_pdp__thumb">
+                            <button type="button" class="DT_pdp__thumb-btn" aria-selected="true" aria-label="View image 1">
+                                <img src="product-spray-1.png" alt="">
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="DT_pdp__main-image">
+                        <img src="product-spray-1.png" alt='26" Glitter Curly Spray Set of 6'>
+                    </div>
+                </div>
+
+                <div class="DT_pdp__accordion">
+                    <details class="DT_pdp__details" open>
+                        <summary class="DT_pdp__summary">
+                            <span>Description</span>
+                            <svg class="DT_pdp__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <p class="DT_pdp__details-body">
+                            Playful curls and sparkling shimmer come together in these glitter curly sprays, designed to bring lively movement and cheerful charm to your seasonal décor. Each spray features whimsical looping strands dusted in radiant glitter, creating eye-catching dimension and texture from every angle. Available in many vibrant color options, they are perfect for adding a pop of personality and sparkle to trees, wreaths, garlands, or festive arrangements. Lighthearted and full of flair, these curly sprays make any display feel instantly more joyful and dynamic.
+                        </p>
+                    </details>
+
+                    <details class="DT_pdp__details">
+                        <summary class="DT_pdp__summary">
+                            <span>Size/Fit (If applicable)</span>
+                            <svg class="DT_pdp__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <p class="DT_pdp__details-body">26" length per spray. Set of 6 sprays included.</p>
+                    </details>
+
+                    <details class="DT_pdp__details">
+                        <summary class="DT_pdp__summary">
+                            <span>Shipping</span>
+                            <svg class="DT_pdp__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <p class="DT_pdp__details-body">Free shipping on orders over $99. Same-day shipping available for orders placed by 2 PM.</p>
+                    </details>
+
+                    <details class="DT_pdp__details">
+                        <summary class="DT_pdp__summary">
+                            <span>Materials/details</span>
+                            <svg class="DT_pdp__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <p class="DT_pdp__details-body">Wired metallic ribbon with glitter coating. Bendable for easy shaping.</p>
+                    </details>
+                </div>
+            </div>
+
+            <!-- Info column -->
+            <div class="DT_pdp__info">
+                <p class="DT_pdp__collection">Everyday Items</p>
+                <h1 class="DT_pdp__title" id="DT_pdp-title">26" Glitter Curly Spray Set of 6</h1>
+
+                <div class="DT_pdp__rating" aria-label="Rated 4.8 out of 5 stars by 127 customers">
+                    <span class="DT_pdp__stars" aria-hidden="true">
+                        ★★★★<span class="DT_pdp__star--empty">★</span>
+                    </span>
+                    <span class="DT_pdp__rating-count">4.8 (127 reviews)</span>
+                </div>
+
+                <div class="DT_pdp__price">
+                    <span class="DT_pdp__price-sale">$30</span>
+                    <span class="DT_pdp__price-original">$35</span>
+                    <span class="DT_pdp__price-save">Save 20%</span>
+                </div>
+
+                <p class="DT_pdp__option-label" id="DT_pdp-color-label">Color</p>
+                <ul class="DT_pdp__swatches" aria-labelledby="DT_pdp-color-label">
+                    <li><button type="button" class="DT_pdp__swatch-btn" aria-pressed="true" aria-label="Champagne">
+                        <img src="swatch-champagne.png" alt="">
+                    </button></li>
+                    <li><button type="button" class="DT_pdp__swatch-btn" aria-pressed="false" aria-label="Gold">
+                        <img src="swatch-gold.png" alt="">
+                    </button></li>
+                    <li><button type="button" class="DT_pdp__swatch-btn" aria-pressed="false" aria-label="Green">
+                        <img src="swatch-green.png" alt="">
+                    </button></li>
+                    <li><button type="button" class="DT_pdp__swatch-btn" aria-pressed="false" aria-label="Red">
+                        <img src="swatch-red.png" alt="">
+                    </button></li>
+                    <li><button type="button" class="DT_pdp__swatch-btn" aria-pressed="false" aria-label="Silver">
+                        <img src="swatch-silver.png" alt="">
+                    </button></li>
+                    <li><button type="button" class="DT_pdp__swatch-btn" aria-pressed="false" aria-label="White">
+                        <img src="swatch-white.png" alt="">
+                    </button></li>
+                </ul>
+
+                <div class="DT_pdp__purchase">
+                    <div class="DT_pdp__qty" role="group" aria-label="Quantity">
+                        <button type="button" class="DT_pdp__qty-btn" data-pdp-qty-decrement aria-label="Decrease quantity">−</button>
+                        <input class="DT_pdp__qty-input" type="number" min="1" value="1" aria-label="Quantity" data-pdp-qty-input>
+                        <button type="button" class="DT_pdp__qty-btn" data-pdp-qty-increment aria-label="Increase quantity">+</button>
+                    </div>
+                    <button type="button" class="DT_pdp__add-to-cart">Add to Cart — $35</button>
+                </div>
+
+                <ul class="DT_pdp__badges">
+                    <li class="DT_pdp__badge">
+                        <svg class="DT_pdp__badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <rect x="1" y="6" width="14" height="11"></rect>
+                            <polygon points="15 9 19 9 22 12 22 17 15 17 15 9"></polygon>
+                            <circle cx="6.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                        <div class="DT_pdp__badge-text">
+                            <span class="DT_pdp__badge-title">Free shipping</span>
+                            <span class="DT_pdp__badge-sub">On orders over $99</span>
+                        </div>
+                    </li>
+
+                    <li class="DT_pdp__badge">
+                        <svg class="DT_pdp__badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        <div class="DT_pdp__badge-text">
+                            <span class="DT_pdp__badge-title">Same-day shipping available</span>
+                            <span class="DT_pdp__badge-sub">30-day return policy</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="DT_pdp__love">
+                    <h2 class="DT_pdp__love-title">Why you'll love them</h2>
+                    <ul class="DT_pdp__love-grid">
+                        <li class="DT_pdp__love-item">
+                            <div class="DT_pdp__love-icon">
+                                <img src="love-bouquet.png" alt="" aria-hidden="true">
+                            </div>
+                            <p class="DT_pdp__love-text">Finishing touch for your décor</p>
+                        </li>
+                        <li class="DT_pdp__love-item">
+                            <div class="DT_pdp__love-icon">
+                                <img src="love-bow.png" alt="" aria-hidden="true">
+                            </div>
+                            <p class="DT_pdp__love-text">Easy to style and layer</p>
+                        </li>
+                        <li class="DT_pdp__love-item">
+                            <div class="DT_pdp__love-icon">
+                                <img src="love-wreath.png" alt="" aria-hidden="true">
+                            </div>
+                            <p class="DT_pdp__love-text">Adds depth and detail</p>
+                        </li>
+                        <li class="DT_pdp__love-item">
+                            <div class="DT_pdp__love-icon">
+                                <img src="love-sweater.png" alt="" aria-hidden="true">
+                            </div>
+                            <p class="DT_pdp__love-text">Completes your holiday look</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+(function () {
+    document.querySelectorAll('.DT_pdp').forEach((pdp) => {
+        // Quantity stepper
+        const input = pdp.querySelector('[data-pdp-qty-input]');
+        const dec = pdp.querySelector('[data-pdp-qty-decrement]');
+        const inc = pdp.querySelector('[data-pdp-qty-increment]');
+
+        if (input && dec && inc) {
+            dec.addEventListener('click', () => {
+                const v = Math.max(1, (parseInt(input.value, 10) || 1) - 1);
+                input.value = v;
+                input.dispatchEvent(new Event('change', { bubbles: true }));
+            });
+            inc.addEventListener('click', () => {
+                const v = (parseInt(input.value, 10) || 1) + 1;
+                input.value = v;
+                input.dispatchEvent(new Event('change', { bubbles: true }));
+            });
+            input.addEventListener('change', () => {
+                const v = parseInt(input.value, 10);
+                if (!Number.isFinite(v) || v < 1) input.value = 1;
+            });
+        }
+
+        // Color swatch toggle
+        const swatches = pdp.querySelectorAll('.DT_pdp__swatch-btn');
+        swatches.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                swatches.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+                btn.setAttribute('aria-pressed', 'true');
+            });
+        });
+
+        // Thumb → main image swap
+        const mainImage = pdp.querySelector('.DT_pdp__main-image img');
+        const thumbs = pdp.querySelectorAll('.DT_pdp__thumb-btn');
+        thumbs.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const img = btn.querySelector('img');
+                if (!img || !mainImage) return;
+                mainImage.src = img.src;
+                thumbs.forEach((b) => b.setAttribute('aria-selected', 'false'));
+                btn.setAttribute('aria-selected', 'true');
+            });
+        });
+    });
+})();
+</script>
+
+
+<style>
+    .DT_details {
+        padding: 64px 0 80px;
+        background-color: #f8ece0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_details *,
+    .DT_details *::before,
+    .DT_details *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_details__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_details__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 40px;
+        font-weight: 500;
+        text-align: center;
+        line-height: 1.2;
+        color: #1f4030;
+        margin: 0 0 89px;
+    }
+
+    .DT_details__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 48px;
+    }
+
+    .DT_details__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 16px;
+        padding: 0 16px;
+    }
+
+    .DT_details__icon {
+        height: 180px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        margin-bottom: 24px;
+    }
+
+    .DT_details__icon img {
+        display: block;
+        max-height: 180px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    .DT_details__card-title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.3;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_details__card-text {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 18px;
+        line-height: 1.5;
+        color: #1a1a1a;
+        margin: 0;
+        max-width: 340px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_details__list {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px 24px;
+        }
+
+        .DT_details__title {
+            font-size: 32px;
+            margin-bottom: 44px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .DT_details {
+            padding: 48px 0 56px;
+        }
+
+        .DT_details__title {
+            font-size: 24px;
+            margin-bottom: 36px;
+        }
+
+        .DT_details__list {
+            grid-template-columns: 1fr;
+            gap: 36px;
+        }
+
+        .DT_details__icon {
+            height: 140px;
+            margin-bottom: 16px;
+        }
+
+        .DT_details__icon img {
+            max-height: 140px;
+        }
+
+        .DT_details__card-title,
+        .DT_details__card-text {
+            font-size: 16px;
+        }
+    }
+</style>
+
+<section class="DT_details" aria-labelledby="DT_details-title">
+    <div class="DT_details__container">
+        <h2 class="DT_details__title" id="DT_details-title">The details that make the difference.</h2>
+
+        <ul class="DT_details__list">
+
+            <li class="DT_details__item">
+                <div class="DT_details__icon">
+                    <img src="./img/pdpd1.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_details__card-title">Make decorating feel effortless.</h3>
+                <p class="DT_details__card-text">An effortless way to add more beauty, personality, and polish to your holiday setup.</p>
+            </li>
+
+            <li class="DT_details__item">
+                <div class="DT_details__icon">
+                    <img src="./img/pdpd2.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_details__card-title">Helps create the feeling people remember.</h3>
+                <p class="DT_details__card-text">Because the magic is never just in the item, it's in how the whole room feels once it's all together.</p>
+            </li>
+
+            <li class="DT_details__item">
+                <div class="DT_details__icon">
+                    <img src="./img/pdpd3.png" alt="" aria-hidden="true">
+                </div>
+                <h3 class="DT_details__card-title">Easy to work into your style.</h3>
+                <p class="DT_details__card-text">Designed to complement a wide range of holiday looks, from classic to bold to playful.</p>
+            </li>
+
+        </ul>
+    </div>
+</section>
+
+
+<style>
+    .DT_ugc {
+        padding: 48px 0 60px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_ugc *,
+    .DT_ugc *::before,
+    .DT_ugc *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_ugc__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+
+    .DT_ugc__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0 0 36px;
+    }
+
+    .DT_ugc__viewport {
+        position: relative;
+    }
+
+    /* Scroll wrapper */
+    .DT_ugc__scroller {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        cursor: grab;
+        padding-bottom: 4px;
+    }
+
+    .DT_ugc__scroller:active {
+        cursor: grabbing;
+    }
+
+    .DT_ugc__scroller::-webkit-scrollbar {
+        display: none;
+    }
+
+    .DT_ugc__strip {
+        list-style: none;
+        margin: 0;
+        padding: 16px 24px;
+        display: flex;
+        gap: 16px;
+        width: max-content;
+        align-items: center;
+    }
+
+    .DT_ugc__item {
+        margin: 0;
+        flex: 0 0 auto;
+        width: 300px;
+        transition: transform 0.3s ease;
+    }
+
+    /* Hero card uses same dimensions as others — only used as the
+       initial scroll target so the carousel opens centered on it. */
+    .DT_ugc__item--hero {
+        width: 300px;
+    }
+
+    .DT_ugc__link {
+        display: block;
+        position: relative;
+        width: 100%;
+        aspect-ratio: 300 / 480;
+        overflow: hidden;
+        background-color: #1a1a1a;
+        text-decoration: none;
+        user-select: none;
+    }
+
+    .DT_ugc__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+        pointer-events: none;
+    }
+
+    .DT_ugc__link:hover .DT_ugc__image,
+    .DT_ugc__link:focus-visible .DT_ugc__image {
+        transform: scale(1.04);
+    }
+
+    .DT_ugc__play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 56px;
+        height: 56px;
+        border-radius: 999px;
+        background-color: rgba(255, 255, 255, 0.92);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .DT_ugc__link:hover .DT_ugc__play,
+    .DT_ugc__link:focus-visible .DT_ugc__play {
+        transform: translate(-50%, -50%) scale(1.08);
+        background-color: #ffffff;
+    }
+
+    .DT_ugc__play svg {
+        width: 18px;
+        height: 18px;
+        fill: #1a1a1a;
+        margin-left: 3px;
+    }
+
+    .DT_ugc__link:focus-visible {
+        outline: 3px solid #c8202c;
+        outline-offset: 3px;
+    }
+
+    /* Nav arrows */
+    .DT_ugc__nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 44px;
+        height: 44px;
+        border-radius: 999px;
+        background-color: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        color: #1a1a1a;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 2;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .DT_ugc__nav--prev { left: 16px; }
+    .DT_ugc__nav--next { right: 16px; }
+
+    .DT_ugc__nav:hover:not(:disabled),
+    .DT_ugc__nav:focus-visible {
+        background-color: #1a1a1a;
+        color: #ffffff;
+    }
+
+    .DT_ugc__nav:focus-visible {
+        outline: 3px solid #c8202c;
+        outline-offset: 3px;
+    }
+
+    .DT_ugc__nav:disabled {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .DT_ugc__nav svg {
+        width: 18px;
+        height: 18px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+    /* CTA */
+    .DT_ugc__cta-wrap {
+        display: flex;
+        justify-content: center;
+        margin-top: 28px;
+    }
+
+    .DT_ugc__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 32px;
+        background-color: transparent;
+        color: #1a1a1a;
+        border: 1px solid #1a1a1a;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        cursor: pointer;
+        transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+
+    .DT_ugc__btn:hover,
+    .DT_ugc__btn:focus-visible {
+        background-color: #1a1a1a;
+        color: #f8ece0;
+        transform: translateY(-2px);
+    }
+
+    .DT_ugc__btn:focus-visible {
+        outline: 3px solid #c8202c;
+        outline-offset: 3px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .DT_ugc__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+        }
+
+        .DT_ugc__strip {
+            gap: 12px;
+            padding: 12px 16px;
+        }
+
+        .DT_ugc__item { width: 240px; }
+        .DT_ugc__item--hero { width: 240px; }
+
+        .DT_ugc__play {
+            width: 46px;
+            height: 46px;
+        }
+        .DT_ugc__play svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Hide arrows on touch — swipe is more natural */
+        .DT_ugc__nav { display: none; }
+    }
+
+    @media (max-width: 480px) {
+        .DT_ugc {
+            padding: 36px 0 44px;
+        }
+
+        .DT_ugc__item { width: 200px; }
+        .DT_ugc__item--hero { width: 200px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_ugc__image,
+        .DT_ugc__play,
+        .DT_ugc__btn,
+        .DT_ugc__item,
+        .DT_ugc__nav { transition: none; }
+        .DT_ugc__link:hover .DT_ugc__image,
+        .DT_ugc__link:focus-visible .DT_ugc__image,
+        .DT_ugc__btn:hover,
+        .DT_ugc__btn:focus-visible { transform: none; }
+        .DT_ugc__link:hover .DT_ugc__play,
+        .DT_ugc__link:focus-visible .DT_ugc__play {
+            transform: translate(-50%, -50%);
+        }
+    }
+</style>
+
+<section class="DT_ugc" aria-labelledby="DT_ugc-title">
+    <div class="DT_ugc__container">
+        <h2 class="DT_ugc__title" id="DT_ugc-title">Look UGC Carousel</h2>
+    </div>
+
+    <div class="DT_ugc__viewport">
+        <button type="button" class="DT_ugc__nav DT_ugc__nav--prev" data-ugc-prev aria-label="Scroll left" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+
+        <div class="DT_ugc__scroller" data-ugc-scroller>
+            <ul class="DT_ugc__strip" aria-label="Customer photos and videos">
+
+                <li class="DT_ugc__item">
+                    <a class="DT_ugc__link" href="/gallery/video-1" aria-label="Watch customer video 1">
+                        <img class="DT_ugc__image" src="./img/ugc1.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+                <li class="DT_ugc__item">
+                    <a class="DT_ugc__link" href="/gallery/video-2" aria-label="Watch customer video 2">
+                        <img class="DT_ugc__image" src="./img/ugc2.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+                <li class="DT_ugc__item DT_ugc__item--hero" data-ugc-hero>
+                    <a class="DT_ugc__link" href="/gallery/video-3" aria-label="Watch customer video 3">
+                        <img class="DT_ugc__image" src="./img/ugc3.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+                <li class="DT_ugc__item">
+                    <a class="DT_ugc__link" href="/gallery/video-4" aria-label="Watch customer video 4">
+                        <img class="DT_ugc__image" src="./img/ugc4.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+                <li class="DT_ugc__item">
+                    <a class="DT_ugc__link" href="/gallery/video-5" aria-label="Watch customer video 5">
+                        <img class="DT_ugc__image" src="./img/ugc5.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+                <li class="DT_ugc__item">
+                    <a class="DT_ugc__link" href="/gallery/video-6" aria-label="Watch customer video 6">
+                        <img class="DT_ugc__image" src="./img/ugc6.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+                <li class="DT_ugc__item">
+                    <a class="DT_ugc__link" href="/gallery/video-7" aria-label="Watch customer video 7">
+                        <img class="DT_ugc__image" src="./img/ugc7.png" alt="" loading="lazy">
+                        <span class="DT_ugc__play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5L7 4.5z"/></svg>
+                        </span>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+        <button type="button" class="DT_ugc__nav DT_ugc__nav--next" data-ugc-next aria-label="Scroll right">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <div class="DT_ugc__container">
+        <div class="DT_ugc__cta-wrap">
+            <a href="/gallery" class="DT_ugc__btn">View Gallery</a>
+        </div>
+    </div>
+</section>
+
+<script>
+(function () {
+    const sections = document.querySelectorAll('.DT_ugc');
+    sections.forEach(initCarousel);
+
+    function initCarousel(section) {
+        const scroller = section.querySelector('[data-ugc-scroller]');
+        const hero = section.querySelector('[data-ugc-hero]');
+        const prevBtn = section.querySelector('[data-ugc-prev]');
+        const nextBtn = section.querySelector('[data-ugc-next]');
+        if (!scroller) return;
+
+        const SCROLL_STEP = 320; // approx one card + gap
+
+        // ── Center the hero card on initial load ────────────────────────
+        function centerHero() {
+            if (!hero) return;
+            const target =
+                hero.offsetLeft - (scroller.clientWidth / 2) + (hero.offsetWidth / 2);
+            scroller.scrollLeft = Math.max(0, target);
+        }
+
+        // Wait for images so offset measurements are accurate
+        const images = scroller.querySelectorAll('img');
+        let pending = images.length;
+        if (pending === 0) {
+            requestAnimationFrame(centerHero);
+        } else {
+            images.forEach((img) => {
+                if (img.complete) {
+                    pending--;
+                    if (pending === 0) requestAnimationFrame(centerHero);
+                } else {
+                    img.addEventListener('load', () => {
+                        pending--;
+                        if (pending === 0) requestAnimationFrame(centerHero);
+                    }, { once: true });
+                    img.addEventListener('error', () => {
+                        pending--;
+                        if (pending === 0) requestAnimationFrame(centerHero);
+                    }, { once: true });
+                }
+            });
+            // safety fallback
+            setTimeout(centerHero, 600);
+        }
+
+        window.addEventListener('resize', () => {
+            // Don't re-center on every resize, but re-center if hero looks badly off
+            // (skip — keeps user's scroll position intact during resize)
+        });
+
+        // ── Arrow buttons ────────────────────────────────────────────────
+        prevBtn?.addEventListener('click', () => {
+            scroller.scrollBy({ left: -SCROLL_STEP, behavior: 'smooth' });
+        });
+        nextBtn?.addEventListener('click', () => {
+            scroller.scrollBy({ left: SCROLL_STEP, behavior: 'smooth' });
+        });
+
+        function updateArrows() {
+            const max = scroller.scrollWidth - scroller.clientWidth;
+            const x = scroller.scrollLeft;
+            if (prevBtn) prevBtn.disabled = x <= 1;
+            if (nextBtn) nextBtn.disabled = x >= max - 1;
+        }
+        scroller.addEventListener('scroll', updateArrows, { passive: true });
+        window.addEventListener('resize', updateArrows);
+        // run once after the hero centering
+        setTimeout(updateArrows, 100);
+
+        // ── Mouse wheel: vertical → horizontal ───────────────────────────
+        scroller.addEventListener('wheel', (e) => {
+            if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+            const max = scroller.scrollWidth - scroller.clientWidth;
+            const x = scroller.scrollLeft;
+            const goingDown = e.deltaY > 0;
+            // Don't trap page scroll at edges
+            if ((goingDown && x >= max - 1) || (!goingDown && x <= 1)) return;
+            e.preventDefault();
+            scroller.scrollLeft += e.deltaY;
+        }, { passive: false });
+
+        // ── Click-and-drag ───────────────────────────────────────────────
+        let isDown = false;
+        let startX = 0;
+        let startScrollLeft = 0;
+        let dragMoved = 0;
+
+        scroller.addEventListener('pointerdown', (e) => {
+            if (e.pointerType === 'mouse' && e.button !== 0) return;
+            isDown = true;
+            startX = e.pageX;
+            startScrollLeft = scroller.scrollLeft;
+            dragMoved = 0;
+        });
+
+        scroller.addEventListener('pointermove', (e) => {
+            if (!isDown) return;
+            const dx = e.pageX - startX;
+            dragMoved = Math.abs(dx);
+            scroller.scrollLeft = startScrollLeft - dx;
+        });
+
+        function endDrag() {
+            if (!isDown) return;
+            isDown = false;
+        }
+        scroller.addEventListener('pointerup', endDrag);
+        scroller.addEventListener('pointercancel', endDrag);
+        scroller.addEventListener('pointerleave', endDrag);
+
+        // Suppress click after drag
+        scroller.addEventListener('click', (e) => {
+            if (dragMoved > 5) {
+                e.preventDefault();
+                e.stopPropagation();
+                dragMoved = 0;
+            }
+        }, true);
+    }
+})();
+</script>
+
+
+<style>
+    .DT_banner {
+        position: relative;
+        padding: 80px 0;
+        background-color: #1a1a1a;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #f3e9d8;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow: hidden;
+    }
+
+    .DT_banner *,
+    .DT_banner *::before,
+    .DT_banner *::after {
+        box-sizing: border-box;
+    }
+
+    /* Subtle dark overlay for text readability */
+    .DT_banner::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        /* background-color: rgba(0, 0, 0, 0.35); */
+        pointer-events: none;
+    }
+
+    .DT_banner__container {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .DT_banner__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 40px;
+        font-weight: 500;
+        line-height: 1.2;
+        color: #f3e9d8;
+        margin: 0;
+    }
+
+    .DT_banner__text {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 18px;
+        line-height: 1.55;
+        color: #f3e9d8;
+        margin: 0;
+        max-width: 720px;
+    }
+
+    .DT_banner__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 32px;
+        margin-top: 8px;
+        background-color: transparent;
+        color: #f3e9d8;
+        border: 1px solid #f3e9d8;
+        text-decoration: none;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+
+    .DT_banner__btn:hover,
+    .DT_banner__btn:focus-visible {
+        background-color: #f3e9d8;
+        color: #1a1a1a;
+        transform: translateY(-2px);
+    }
+
+    .DT_banner__btn:focus-visible {
+        outline: 3px solid rgba(255, 255, 255, 0.6);
+        outline-offset: 3px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .DT_banner {
+            padding: 60px 0;
+        }
+
+        .DT_banner__title {
+            font-size: 28px;
+        }
+
+        .DT_banner__text {
+            font-size: 16px;
+        }
+
+        .DT_banner__btn {
+            font-size: 13px;
+            padding: 12px 28px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .DT_banner {
+            padding: 48px 0;
+        }
+
+        .DT_banner__title {
+            font-size: 24px;
+        }
+
+        .DT_banner__text {
+            font-size: 15px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_banner__btn { transition: none; }
+        .DT_banner__btn:hover,
+        .DT_banner__btn:focus-visible { transform: none; }
+    }
+</style>
+
+<section class="DT_banner" aria-labelledby="DT_banner-title" style="background-image: url('./img/pdpbanner.png');">
+    <div class="DT_banner__container">
+        <h2 class="DT_banner__title" id="DT_banner-title">Make Every Moment Extra.</h2>
+        <p class="DT_banner__text">
+            Whether it's decorating with family, hosting friends, or seeing the room come together for the first time, the right pieces help turn your holiday vision into something everyone feels the moment they walk in.
+        </p>
+        <a href="/pages/about" class="DT_banner__btn" aria-label="Learn more about The Christmas Palace">Learn More</a>
+    </div>
+</section>
+
+
+<style>
+    .DT_compare {
+        padding: 80px 0 64px;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_compare *,
+    .DT_compare *::before,
+    .DT_compare *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_compare__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+
+    /* Outer frame — relative so the red middle background and floating logo can be positioned */
+    .DT_compare__frame {
+        position: relative;
+    }
+
+    /* The red "pillar" sits behind the rows, visually extending above and below */
+    .DT_compare__frame::before {
+        content: '';
+        position: absolute;
+        top: -32px;
+        bottom: -32px;
+        left: 50%;
+        width: 280px;
+        margin-left: -140px;
+        background-color: #a81e22;
+        z-index: 0;
+    }
+
+    /* The green background sits behind the rows on the sides only */
+    .DT_compare__frame::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-color: #1f4030;
+        z-index: 0;
+    }
+
+    /* Logo overlapping the top */
+    .DT_compare__logo {
+        position: absolute;
+        left: 50%;
+        top: -64px;
+        transform: translateX(-50%);
+        width: 240px;
+        max-width: 80%;
+        z-index: 3;
+        pointer-events: none;
+    }
+
+    .DT_compare__logo img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* The list of rows */
+    .DT_compare__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        z-index: 2;
+    }
+
+    /* Each row spans all three columns */
+    .DT_compare__row {
+        display: grid;
+        grid-template-columns: 1fr 280px 1fr;
+        align-items: stretch;
+        /* border-bottom: 1px solid rgba(243, 233, 216, 0.2); */
+        color: #f3e9d8;
+    }
+
+    .DT_compare__row:last-child {
+        border-bottom: 0;
+    }
+
+    /* Row cells */
+    .DT_compare__cell {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 18px;
+        line-height: 1.4;
+        padding: 18px 40px;
+        display: flex;
+        align-items: center;
+        min-height: 64px;
+    }
+
+    .DT_compare__cell--feature {
+        text-align: left;
+    }
+
+    .DT_compare__cell--us {
+        justify-content: center;
+        text-align: center;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .DT_compare__cell--them {
+        justify-content: center;
+        text-align: right;
+    }
+
+    /* First row = headings */
+    .DT_compare__row--head .DT_compare__cell {
+        font-size: 24px;
+        font-weight: 400;
+        padding-top: 28px;
+        padding-bottom: 28px;
+        min-height: 80px;
+    }
+
+    /* Hide the middle column heading text (the logo takes its visual place,
+       but the cell stays in the DOM for screen readers and grid alignment) */
+    .DT_compare__row--head .DT_compare__cell--us {
+        font-size: 0;
+        color: transparent;
+    }
+
+    .DT_compare__cell--us{
+        background-color: #A81E22;
+    }
+
+    /* Icons */
+    .DT_compare__icon {
+        width: 22px;
+        height: 22px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        color: #f3e9d8;
+    }
+
+    .DT_compare__sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_compare {
+            padding: 64px 0 48px;
+        }
+
+        .DT_compare__frame::before {
+            width: 200px;
+            margin-left: -100px;
+        }
+
+        .DT_compare__row {
+            grid-template-columns: 1fr 200px 1fr;
+        }
+
+        .DT_compare__cell {
+            font-size: 16px;
+            padding: 14px 24px;
+            min-height: 56px;
+        }
+
+        .DT_compare__row--head .DT_compare__cell {
+            font-size: 20px;
+            padding-top: 22px;
+            padding-bottom: 22px;
+            min-height: 72px;
+        }
+
+        .DT_compare__logo {
+            width: 180px;
+            top: -48px;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .DT_compare__frame::before {
+            width: 90px;
+            margin-left: -45px;
+        }
+
+        .DT_compare__row {
+            grid-template-columns: 1.5fr 90px 1fr;
+        }
+
+        .DT_compare__cell {
+            font-size: 14px;
+            padding: 12px 14px;
+            min-height: 50px;
+        }
+
+        .DT_compare__cell--us {
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+
+        .DT_compare__row--head .DT_compare__cell {
+            font-size: 16px;
+            padding-top: 18px;
+            padding-bottom: 18px;
+            min-height: 64px;
+        }
+
+        .DT_compare__icon {
+            width: 18px;
+            height: 18px;
+        }
+
+        .DT_compare__logo {
+            width: 130px;
+            top: -32px;
+        }
+    }
+</style>
+
+<section class="DT_compare" aria-label="Comparison: The Christmas Palace vs typical retailer">
+    <div class="DT_compare__container">
+        <div class="DT_compare__frame">
+
+            <img class="DT_compare__logo" src="./img/pdplogo.png" alt="The Christmas Palace — All Seasons Decor">
+
+            <ul class="DT_compare__list">
+
+                <!-- Heading row -->
+                <li class="DT_compare__row DT_compare__row--head">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Make Every Moment Extra.</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">The Christmas Palace</div>
+                    <div class="DT_compare__cell DT_compare__cell--them">Typical Big-Box Retailer</div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Distinctive holiday designs</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Pieces selected for coordinated decorating</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Curated seasonal collections</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Designed to create a finished holiday look</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Same-day shipping on most orders</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Expert decorating guidance available</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Open year-round for holiday shopping</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+                <li class="DT_compare__row">
+                    <div class="DT_compare__cell DT_compare__cell--feature">Trusted holiday retailer since 1992</div>
+                    <div class="DT_compare__cell DT_compare__cell--us">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="5 12 10 17 19 7"></polyline></svg>
+                        <span class="DT_compare__sr-only">Yes</span>
+                    </div>
+                    <div class="DT_compare__cell DT_compare__cell--them">
+                        <svg class="DT_compare__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                        <span class="DT_compare__sr-only">No</span>
+                    </div>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+<style>
+    .DT_faq {
+        padding: 56px 0;
+        background-color: #ffffff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_faq *,
+    .DT_faq *::before,
+    .DT_faq *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_faq__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    .DT_faq__title {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 24px;
+        font-weight: 500;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: #1a1a1a;
+        margin: 0 0 36px;
+    }
+
+    .DT_faq__columns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 24px;
+        align-items: start;
+    }
+
+    .DT_faq__col {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .DT_faq__item {
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        background-color: #ffffff;
+        transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .DT_faq__item[open] {
+        background-color: #FEF5EC;
+        border-color: #e8d6bf;
+    }
+
+    .DT_faq__summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 18px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.3;
+        color: #1a1a1a;
+    }
+
+    .DT_faq__summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .DT_faq__summary:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: -2px;
+    }
+
+    .DT_faq__chevron {
+        flex-shrink: 0;
+        width: 18px;
+        height: 18px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: transform 0.25s ease;
+    }
+
+    .DT_faq__item[open] .DT_faq__chevron {
+        transform: rotate(180deg);
+    }
+
+    .DT_faq__answer {
+        padding: 0 22px 18px;
+        font-size: 16px;
+        line-height: 1.6;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .DT_faq__columns {
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .DT_faq__summary {
+            padding: 16px 18px;
+            font-size: 18px;
+        }
+
+        .DT_faq__answer {
+            padding: 0 18px 16px;
+            font-size: 15px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .DT_faq {
+            padding: 40px 0;
+        }
+        .DT_faq__title {
+            font-size: 20px;
+            letter-spacing: 0.14em;
+            margin-bottom: 28px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_faq__item,
+        .DT_faq__chevron { transition: none; }
+    }
+</style>
+
+<section class="DT_faq" aria-labelledby="DT_faq-title">
+    <div class="DT_faq__container">
+        <h2 class="DT_faq__title" id="DT_faq-title">Questions before you buy?</h2>
+
+        <div class="DT_faq__columns">
+
+            <div class="DT_faq__col">
+
+                <details class="DT_faq__item" open>
+                    <summary class="DT_faq__summary">
+                        <span>Question 1</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat. Imperdiet suscipit quam suspendisse rhoncus sollicitudin etiam id sed. Lorem scelerisque condimentum purus faucibus velit at consectetur ut eget.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 2</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 3</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 4</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+            </div>
+
+            <div class="DT_faq__col">
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 5</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 6</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 7</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+                <details class="DT_faq__item">
+                    <summary class="DT_faq__summary">
+                        <span>Question 8</span>
+                        <svg class="DT_faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </summary>
+                    <p class="DT_faq__answer">
+                        Lorem ipsum dolor sit amet consectetur. Posuere in porttitor lectus volutpat.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    .DT_footer {
+        padding: 56px 0 28px;
+        background-color: #f8ece0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .DT_footer *,
+    .DT_footer *::before,
+    .DT_footer *::after {
+        box-sizing: border-box;
+    }
+
+    .DT_footer__container {
+        width: 100%;
+        max-width: 1340px;
+        margin: 0 auto;
+        padding: 0 22px;
+    }
+
+    /* Top grid */
+    .DT_footer__grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr 1.4fr;
+        gap: 40px;
+        padding-bottom: 40px;
+    }
+
+    .DT_footer__col {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .DT_footer__heading {
+        font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 120%;
+        color: #3F2120;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #1a1a1a;
+        margin: 0 0 4px;
+    }
+
+    .DT_footer__text {
+        font-size: 16px;
+        line-height: 1.55;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    .DT_footer__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .DT_footer__link {
+        font-size: 16px;
+        line-height: 1.4;
+        color: #1a1a1a;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+    .DT_footer__link:hover,
+    .DT_footer__link:focus-visible {
+        color: #c8202c;
+    }
+
+    .DT_footer__link:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: 2px;
+    }
+
+    /* Newsletter form */
+    .DT_footer__form {
+        display: flex;
+        align-items: stretch;
+        gap: 0;
+        max-width: 360px;
+    }
+
+    .DT_footer__input {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 14px;
+        font: inherit;
+        font-size: 16px;
+        color: #1a1a1a;
+        background-color: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        outline: none;
+    }
+
+    .DT_footer__input:focus {
+        border-color: #1a1a1a;
+    }
+
+    .DT_footer__submit {
+        padding: 10px 22px;
+        background-color: #c8202c;
+        color: #ffffff;
+        border: 1px solid #c8202c;
+        font: inherit;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .DT_footer__submit:hover,
+    .DT_footer__submit:focus-visible {
+        background-color: #a51a23;
+        border-color: #a51a23;
+    }
+
+    .DT_footer__submit:focus-visible {
+        outline: 2px solid #1a1a1a;
+        outline-offset: 2px;
+    }
+
+    /* Social icons */
+    .DT_footer__social {
+        list-style: none;
+        margin: 4px 0 0;
+        padding: 0;
+        display: flex;
+        gap: 16px;
+    }
+
+    .DT_footer__social-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        color: #1a1a1a;
+        transition: color 0.2s ease;
+    }
+
+    .DT_footer__social-link:hover,
+    .DT_footer__social-link:focus-visible {
+        color: #c8202c;
+    }
+
+    .DT_footer__social-link:focus-visible {
+        outline: 2px solid #c8202c;
+        outline-offset: 4px;
+        border-radius: 2px;
+    }
+
+    .DT_footer__social-link svg {
+        width: 22px;
+        height: 22px;
+        fill: currentColor;
+    }
+
+    /* Bottom bar */
+    .DT_footer__bottom {
+        border-top: 1px solid rgba(0, 0, 0, 0.15);
+        padding-top: 24px;
+        text-align: center;
+    }
+
+    .DT_footer__copyright {
+        font-size: 14px;
+        line-height: 1.4;
+        color: #1a1a1a;
+        margin: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .DT_footer__grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 32px 24px;
+        }
+    }
+
+    @media (max-width: 540px) {
+        .DT_footer {
+            padding: 40px 0 24px;
+        }
+
+        .DT_footer__grid {
+            grid-template-columns: 1fr;
+            gap: 28px;
+        }
+
+        .DT_footer__form {
+            max-width: 100%;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .DT_footer__link,
+        .DT_footer__submit,
+        .DT_footer__social-link { transition: none; }
+    }
+</style>
+
+<footer class="DT_footer">
+    <div class="DT_footer__container">
+
+        <div class="DT_footer__grid">
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">About The Christmas Palace</h3>
+                <p class="DT_footer__text">Curating beautiful, timeless pieces for your home.</p>
+            </div>
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">Customer Service</h3>
+                <ul class="DT_footer__list">
+                    <li><a class="DT_footer__link" href="/contact">Contact Us</a></li>
+                    <li><a class="DT_footer__link" href="/policies/shipping-policy">Shipping &amp; Returns</a></li>
+                    <li><a class="DT_footer__link" href="/pages/faq">FAQ</a></li>
+                    <li><a class="DT_footer__link" href="/pages/design-services">Design Services</a></li>
+                    <li><a class="DT_footer__link" href="/pages/design-system">Design System</a></li>
+                </ul>
+            </div>
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">Shop</h3>
+                <ul class="DT_footer__list">
+                    <li><a class="DT_footer__link" href="/collections/new-arrivals">New Arrivals</a></li>
+                    <li><a class="DT_footer__link" href="/collections/best-sellers">Best Sellers</a></li>
+                    <li><a class="DT_footer__link" href="/collections/sale">Sale</a></li>
+                </ul>
+            </div>
+
+            <div class="DT_footer__col">
+                <h3 class="DT_footer__heading">Stay Connected</h3>
+                <p class="DT_footer__text">Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form class="DT_footer__form" action="/newsletter" method="post" novalidate>
+                    <label class="visually-hidden" for="DT_footer-email">Email address</label>
+                    <input
+                        id="DT_footer-email"
+                        class="DT_footer__input"
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                    <button type="submit" class="DT_footer__submit">Join</button>
+                </form>
+
+                <ul class="DT_footer__social" aria-label="Social media links">
+                    <li>
+                        <a class="DT_footer__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.6-.07 4.85c-.06 1.17-.26 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.42-1.27.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.06-1.8-.26-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.42-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.06-1.17.26-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.95c-3.15 0-3.5 0-4.74.07-1.07.05-1.65.23-2.04.38-.5.2-.86.44-1.24.82-.38.38-.62.74-.82 1.24-.15.4-.33.97-.38 2.04-.06 1.24-.07 1.6-.07 4.74s0 3.5.07 4.74c.05 1.07.23 1.65.38 2.04.2.5.44.86.82 1.24.38.38.74.62 1.24.82.4.15.97.33 2.04.38 1.24.06 1.6.07 4.74.07s3.5 0 4.74-.07c1.07-.05 1.65-.23 2.04-.38.5-.2.86-.44 1.24-.82.38-.38.62-.74.82-1.24.15-.4.33-.97.38-2.04.06-1.24.07-1.6.07-4.74s0-3.5-.07-4.74c-.05-1.07-.23-1.65-.38-2.04-.2-.5-.44-.86-.82-1.24-.38-.38-.74-.62-1.24-.82-.4-.15-.97-.33-2.04-.38-1.24-.06-1.6-.07-4.74-.07zm0 3.32a4.53 4.53 0 1 1 0 9.06 4.53 4.53 0 0 1 0-9.06zm0 1.95a2.58 2.58 0 1 0 0 5.16 2.58 2.58 0 0 0 0-5.16zm5.78-2.18a1.06 1.06 0 1 1-2.12 0 1.06 1.06 0 0 1 2.12 0z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="DT_footer__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M14 7h2.5V4h-2.5C12 4 10.5 5.5 10.5 7.5V10H8v3h2.5v8h3v-8H16l.5-3h-3V8c0-.55.45-1 1-1z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="DT_footer__social-link" href="https://www.twitter.com/" target="_blank" rel="noopener" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M22 5.92a8.2 8.2 0 0 1-2.36.65 4.12 4.12 0 0 0 1.81-2.27 8.22 8.22 0 0 1-2.61 1 4.1 4.1 0 0 0-7 3.74A11.65 11.65 0 0 1 3.4 4.78a4.1 4.1 0 0 0 1.27 5.47 4.07 4.07 0 0 1-1.86-.51v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 2 18.45a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.25 11.68-11.68 0-.18 0-.36-.01-.53A8.32 8.32 0 0 0 22 5.92z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="DT_footer__bottom">
+            <p class="DT_footer__copyright">&copy; 2026 The Christmas Palace. All rights reserved.</p>
+        </div>
+
+    </div>
+
+    <span class="visually-hidden" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;"></span>
+</footer>
+
+<style>
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+</style>
+
+
+</body>
+</html>
